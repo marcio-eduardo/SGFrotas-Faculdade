@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Etapa 1 — Documento de Escopo e Plano de Trabalho | Ciência de Dados (2026.2)</title>
+  <style>
+    body { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; color: #0f172a; line-height: 1.6; max-width: 920px; margin: 40px auto; padding: 0 24px; background: #fff; }
+    h1, h2, h3 { color: #0b1120; margin-top: 26px; }
+    h1 { font-size: 24px; border-bottom: 2px solid #b91c1c; padding-bottom: 10px; }
+    h2 { font-size: 18px; border-bottom: 1px solid #e2e8f0; padding-bottom: 6px; }
+    h3 { font-size: 15px; color: #1e293b; }
+    .meta { background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 10px; padding: 14px 18px; font-size: 14px; margin-bottom: 20px; }
+    .badge { display: inline-block; background: #fef2f2; color: #991b1b; border: 1px solid #fecaca; border-radius: 999px; padding: 2px 10px; font-size: 12px; font-weight: 600; margin-bottom: 8px; }
+    table { width: 100%; border-collapse: collapse; margin: 14px 0; font-size: 13.5px; }
+    th, td { border: 1px solid #cbd5e1; padding: 8px 10px; text-align: left; vertical-align: top; }
+    th { background: #f1f5f9; color: #0f172a; }
+    blockquote { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 12px 16px; border-radius: 6px; margin: 14px 0; font-size: 14px; }
+    .notice { background: #eff6ff; border-left: 4px solid #2563eb; padding: 12px 16px; border-radius: 6px; margin: 14px 0; font-size: 14px; }
+    code { font-family: "JetBrains Mono", Consolas, monospace; background: #f1f5f9; padding: 1px 5px; border-radius: 4px; font-size: 90%; }
+    ul, ol { padding-left: 20px; }
+    li { margin-bottom: 5px; }
+    .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 12px 0; }
+    .card { border: 1px solid #e2e8f0; border-radius: 8px; padding: 12px 14px; background: #fcfcfd; }
+    .card strong { color: #991b1b; }
+    @media print { body { margin: 16px; max-width: 100%; } .card, table, blockquote, .notice { break-inside: avoid; } }
+  </style>
+</head>
+<body>
+  <span class="badge">Centro Universitário Unicarioca • Etapa 1 (Semanas 1–3)</span>
+  <h1>Documento de Escopo e Plano de Trabalho — Projeto de Extensão em Ciência de Dados</h1>
+
+  <div class="meta">
+    <strong>Instituição:</strong> Centro Universitário Unicarioca • <strong>Curso:</strong> Ciência da Computação<br/>
+    <strong>Disciplina:</strong> Projeto de Extensão em Ciência de Dados (<code>2026.2</code>) • <strong>Modalidade:</strong> Presencial / Híbrida<br/>
+    <strong>Professor(a) Orientador(a):</strong> Ana Carolina Carius<br/>
+    <strong>Aluno Responsável (Execução Individual):</strong> <strong>Marcio da Silva Eduardo</strong> | Matrícula: <code>2013101545</code>
+  </div>
+
+  <h2>1. Identificação e Enquadramento do Tema Próprio</h2>
+  <p><strong>Título Proposto:</strong> <em>Ciência de Dados Aplicada à Segurança Viária, Padrões de Ocorrências de Trânsito e Eficiência Energética no Entorno da Unicarioca (Rio Comprido / Zona Norte RJ) e Corredores Metropolitanos</em>.</p>
+  <p>Em conformidade com a <strong>Seção 4 do Briefing</strong> (<em>"Caso não queiram optar por um dos temas a seguir, os alunos podem trazer suas próprias ideias para a elaboração do projeto"</em>), adota-se um <strong>Tema Próprio</strong> com aderência transversal ao <strong>Tema 4 (Mobilidade Urbana)</strong>, conectando o domínio de auditoria viária e de consumo do sistema <strong>SGFrotas</strong> a um pipeline completo e original de Ciência de Dados baseado <strong>exclusivamente em dados públicos reais</strong> (sem dados sintéticos ou fictícios).</p>
+
+  <blockquote>
+    <strong>Pergunta Central:</strong> Quais padrões temporais, espaciais e operacionais caracterizam os sinistros/ocorrências viárias e a dinâmica dos preços e custos de abastecimento no entorno do Rio Comprido, da Zona Norte do Rio de Janeiro e dos principais corredores metropolitanos que conectam a região, e como indicadores estatísticos em um dashboard acessível podem apoiar a prevenção de riscos e decisões mais econômicas para a comunidade?
+  </blockquote>
+
+  <h3>Perguntas Secundárias Investigáveis</h3>
+  <ol>
+    <li><strong>Concentração Temporal:</strong> Quais dias da semana, faixas horárias e turnos concentram maior incidência e gravidade de sinistros/ocorrências viárias nos corredores ligados ao entorno da Unicarioca e Zona Norte do RJ?</li>
+    <li><strong>Concentração Espacial:</strong> Quais trechos viários, rodovias de acesso (ex.: BR-101/Avenida Brasil, BR-116/Dutra, Ponte Rio-Niterói e vias arteriais do entorno) e condições de pista concentram mais ocorrências críticas?</li>
+    <li><strong>Fatores Associados:</strong> Qual a relação entre tipos de veículo envolvidos, causas presumidas, iluminação/condição meteorológica e gravidade das ocorrências?</li>
+    <li><strong>Custo e Eficiência Energética:</strong> Como evoluiu a série histórica oficial de preços de combustíveis (Gasolina, Etanol e Diesel) no município do Rio de Janeiro (ANP), e qual o impacto na paridade energética Etanol/Gasolina e no custo de deslocamento da comunidade?</li>
+  </ol>
+
+  <h2>2. Consolidação das 10 Decisões do Briefing (Seção 7)</h2>
+  <div class="grid-2">
+    <div class="card">
+      <strong>1. Escolha do Tema</strong><br/>
+      Tema Próprio (Segurança Viária, Infrações/Ocorrências e Eficiência de Combustíveis) submetido dentro do prazo de 2 semanas para aprovação da Profª Ana Carolina Carius.
+    </div>
+    <div class="card">
+      <strong>2. Delimitação Geográfica</strong><br/>
+      Núcleo no <strong>Rio Comprido</strong> e bairros da <strong>Zona Norte / Centro-Norte do RJ</strong> (Tijuca, Estácio, São Cristóvão, Maracanã, Méier, Bonsucesso) + corredores federais metropolitanos (<code>UF = RJ</code>, BR-101 e BR-116).
+    </div>
+    <div class="card">
+      <strong>3. Delimitação Temática</strong><br/>
+      Foco objetivo em 3 eixos: (a) dinâmica temporal/espacial de sinistros; (b) infraestrutura viária e contexto demográfico local; (c) série de preços e paridade energética de combustíveis no RJ.
+    </div>
+    <div class="card">
+      <strong>4. Fontes de Dados Reais</strong><br/>
+      100% públicas e gratuitas: <strong>PRF Dados Abertos</strong>, <strong>Data.Rio / CET-Rio</strong>, <strong>ANP (Série Histórica de Preços)</strong> e <strong>IBGE/Censo</strong> (disponibilidade e schemas validados na Etapa 2).
+    </div>
+    <div class="card">
+      <strong>5. Estratégia de Coleta Primária</strong><br/>
+      Opcional e complementar (questionário anônimo via Google Forms com TCLE para percepção local de 20–40 participantes). O projeto é 100% viável com dados públicos, sem depender de parcerias formais.
+    </div>
+    <div class="card">
+      <strong>6. Ferramentas Tecnológicas</strong><br/>
+      <code>Python 3.12+</code> (<code>pandas</code>, <code>NumPy</code>), <code>SQLite</code>, <code>Jupyter Notebook / Google Colab</code>, <code>Matplotlib</code>, <code>Seaborn</code>, <code>Folium</code>, HTML/Dashboard e <code>Git/GitHub</code> — tudo gratuito.
+    </div>
+    <div class="card">
+      <strong>7. Execução Individual</strong><br/>
+      Conduzido integralmente por <strong>Marcio da Silva Eduardo (<code>2013101545</code>)</strong>, com escopo realista dividido em 5 diretórios modulares e ciência formal solicitada à Profª Orientadora.
+    </div>
+    <div class="card">
+      <strong>8. Escopo do Produto Final</strong><br/>
+      4 entregáveis obrigatórios: (a) Relatório Diagnóstico, (b) Dashboard/Visualizações interativas, (c) Apresentação Final e (d) Base de Dados Tratada + Dicionário e Notebook EDA.
+    </div>
+    <div class="card">
+      <strong>9. Comunicação com a Comunidade</strong><br/>
+      Tradução de estatísticas em recomendações práticas de prevenção de risco viário e economia no abastecimento, em linguagem simples e formato HTML/PDF compartilhável.
+    </div>
+    <div class="card">
+      <strong>10. Aspectos Éticos e LGPD</strong><br/>
+      Conformidade total com a Lei nº 13.709/2018: zero placas, CPFs, CNHs ou nomes; TCLE obrigatório caso haja formulário; zero fabricação de dados e citação fiel de fontes oficiais.
+    </div>
+  </div>
+
+  <div class="notice">
+    <strong>Registro Formal à Profª Ana Carolina Carius (Execução Individual):</strong> Embora a Seção 2 e a Seção 8 do Briefing prevejam grupos de 3 a 5 alunos (e a Seção 12 atribua 10% ao critério <em>"Trabalho em equipe"</em>), registra-se com transparência que este trabalho será desenvolvido <strong>individualmente</strong> pelo aluno <strong>Marcio da Silva Eduardo (Matrícula: 2013101545)</strong>, com escopo calibrado para entrega integral de todas as etapas ao longo das 15 semanas. Solicita-se ciência e validação docente quanto a esta configuração.
+  </div>
+
+  <h2>3. Fontes de Dados Oficiais Planejadas</h2>
+  <table>
+    <thead>
+      <tr><th>Fonte</th><th>Órgão / Portal</th><th>Dados Esperados</th><th>Uso na Pesquisa</th><th>Status</th></tr>
+    </thead>
+    <tbody>
+      <tr><td><strong>Dados Abertos PRF</strong></td><td>Polícia Rodoviária Federal (<code>dados.gov.br</code> / PRF)</td><td>Sinistros rodoviários (data, hora, UF, município, BR, km, causa, tipo, vítimas, coordenadas)</td><td>Picos horários/semanais, gravidade e mapas de calor na RM/RJ</td><td>Validar e baixar na Etapa 2</td></tr>
+      <tr><td><strong>Data.Rio / CET-Rio</strong></td><td>Instituto Pereira Passos / Prefeitura RJ</td><td>Malha de bairros/RAs, equipamentos viários e mobilidade no Rio Comprido e Zona Norte</td><td>Recorte espacial do entorno Unicarioca e cruzamento urbano</td><td>Confirmar arquivos CSV/GeoJSON na Etapa 2</td></tr>
+      <tr><td><strong>Série Histórica ANP</strong></td><td>Agência Nacional do Petróleo (<code>dados.gov.br</code> / ANP)</td><td>Preços médios semanais/semestrais de combustíveis no município do Rio de Janeiro</td><td>Paridade Etanol/Gasolina, tendência e outliers (<code>IQR</code>/<code>Z-Score</code>)</td><td>Validar e baixar na Etapa 2</td></tr>
+      <tr><td><strong>Censo / IBGE</strong></td><td>IBGE (API SIDRA / Censo)</td><td>População por bairros e Regiões Administrativas do Rio de Janeiro</td><td>Normalização per capita e contextualização social</td><td>Consultar na Etapa 2</td></tr>
+    </tbody>
+  </table>
+
+  <h2>4. Cronograma Individual em 5 Etapas (Seção 9 do Briefing)</h2>
+  <table>
+    <thead>
+      <tr><th>Etapa</th><th>Semanas</th><th>Atividades Principais</th><th>Entregável e Pasta</th></tr>
+    </thead>
+    <tbody>
+      <tr><td><strong>Etapa 1: Compreensão do Problema</strong></td><td>Semanas 1–3</td><td>Tema próprio, delimitação Rio Comprido/Zona Norte, fontes públicas, TCLE e aprovação docente</td><td><code>Documento_Escopo_Ciencia_Dados.md/.html</code> (<code>01_escopo/</code>)</td></tr>
+      <tr><td><strong>Etapa 2: Coleta de Dados</strong></td><td>Semanas 3–6</td><td>Scripts Python de download oficial (PRF, Data.Rio, ANP, IBGE), catalogação e verificação de encoding</td><td>Bases brutas + <code>README_fontes.md</code> (<code>02_dados_brutos/</code>)</td></tr>
+      <tr><td><strong>Etapa 3: Tratamento e Limpeza</strong></td><td>Semanas 6–8</td><td>Limpeza <code>pandas</code>, normalização geográfica, remoção de duplicatas, carga <code>SQLite</code> e dicionário</td><td>Base limpa (CSV/Parquet/SQLite) + Antes vs. Depois (<code>03_dados_tratados/</code>)</td></tr>
+      <tr><td><strong>Etapa 4: Análise Exploratória (EDA)</strong></td><td>Semanas 8–11</td><td>Notebook <code>.ipynb</code>: estatísticas, séries temporais, KPIs, anomalias e mapas <code>Folium</code></td><td>Notebook executado + gráficos (<code>04_notebooks_eda/</code>)</td></tr>
+      <tr><td><strong>Etapa 5: Produto e Comunicação</strong></td><td>Semanas 11–15</td><td>Dashboard interativo, Relatório Diagnóstico em linguagem simples e Apresentação Final</td><td>Relatório + Dashboard + Slides (<code>05_produto_relatorio/</code>)</td></tr>
+    </tbody>
+  </table>
+
+  <h2>5. Alinhamento aos Critérios de Avaliação (Seção 12)</h2>
+  <table>
+    <thead>
+      <tr><th>Critério</th><th>Peso</th><th>Evidência Auditável no Projeto</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Compreensão do problema</td><td><strong>15%</strong></td><td>Documento de Escopo (Etapa 1), perguntas investigáveis e delimitação territorial clara.</td></tr>
+      <tr><td>Coleta e tratamento de dados</td><td><strong>20%</strong></td><td>Scripts reproduzíveis, bases brutas documentadas, pipeline <code>pandas</code>/<code>SQLite</code> e relatório Antes vs. Depois.</td></tr>
+      <tr><td>Análise e indicadores</td><td><strong>25%</strong></td><td>Notebook EDA executado com estatísticas descritivas, KPIs, correlações e detecção de anomalias.</td></tr>
+      <tr><td>Visualização e comunicação</td><td><strong>20%</strong></td><td>Mapas <code>Folium</code>, gráficos <code>Matplotlib</code>/<code>Seaborn</code> e diagnóstico em linguagem acessível sem jargão.</td></tr>
+      <tr><td>Produto final</td><td><strong>10%</strong></td><td>Dashboard funcional conectado aos dados reais tratados + Apresentação Final estruturada.</td></tr>
+      <tr><td>Organização e participação (Individual)</td><td><strong>10%</strong></td><td>Histórico completo por etapas, versionamento organizado e acompanhamento com a Profª Orientadora.</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Anexo A — Modelo de TCLE Simplificado (Eventual Coleta Primária Opcional)</h2>
+  <blockquote>
+    <strong>TERMO DE CONSENTIMENTO LIVRE E ESCLARECIDO (TCLE) — PESQUISA ACADÊMICA DE EXTENSÃO</strong><br/>
+    Você está sendo convidado(a) a responder a um breve questionário acadêmico da disciplina <strong>Projeto de Extensão em Ciência de Dados</strong> (Centro Universitário Unicarioca), conduzido por <strong>Marcio da Silva Eduardo</strong> (Matrícula <code>2013101545</code>) sob orientação da <strong>Profª Ana Carolina Carius</strong>.<br/>
+    <strong>1. Objetivo:</strong> Mapear a percepção de mobilidade, pontos de risco viário e custos de deslocamento no Rio Comprido e Zona Norte do RJ.<br/>
+    <strong>2. Privacidade (LGPD — Lei nº 13.709/2018):</strong> Nenhum dado pessoal identificável (nome, e-mail, CPF, telefone ou placa) será coletado. Os resultados serão divulgados apenas de forma estatística e agregada.<br/>
+    <strong>3. Voluntariedade:</strong> A participação é gratuita e voluntária, podendo ser interrompida a qualquer momento.<br/>
+    <em>[ ] Li, compreendi os termos e concordo voluntariamente em participar.</em>
+  </blockquote>
+</body>
+</html>

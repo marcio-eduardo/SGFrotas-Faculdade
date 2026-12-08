@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Roteiro de Vídeo Demonstrativo — SGFrotas</title>
+  <style>
+    body { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; color: #0f172a; line-height: 1.6; max-width: 900px; margin: 40px auto; padding: 0 24px; background: #fff; }
+    h1, h2 { color: #0b1120; margin-top: 24px; border-bottom: 1px solid #e2e8f0; padding-bottom: 6px; }
+    .meta { background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 10px; padding: 14px 18px; font-size: 14px; }
+    .scene { border: 1px solid #e2e8f0; border-radius: 10px; padding: 14px 18px; margin: 14px 0; background: #fcfcfd; }
+    .time { display: inline-block; background: #0284c7; color: #fff; font-weight: 700; font-size: 12px; padding: 2px 8px; border-radius: 999px; margin-bottom: 6px; }
+    code { font-family: "JetBrains Mono", Consolas, monospace; background: #f1f5f9; padding: 1px 5px; border-radius: 4px; font-size: 90%; }
+    @media print { body { margin: 16px; } }
+  </style>
+</head>
+<body>
+  <h1>Roteiro de Vídeo Curto (Screen-Share — 4 min) — SGFrotas</h1>
+  <div class="meta">
+    <strong>Disciplina:</strong> SM262208 - 134498 - Projeto de Extensão de Computação Avançada<br/>
+    <strong>Projeto:</strong> SGFrotas — Sistema Integrado de Gestão de Frotas e Operações de Campo<br/>
+    <strong>Alunos:</strong> Marcio da Silva Eduardo (2013101545) • Antônio Costa Gomes da Silva (2024201078)<br/>
+    <strong>Ambiente da Gravação:</strong> <code>http://localhost:8082</code> (Docker Produção + Supabase)
+  </div>
+
+  <div class="scene">
+    <span class="time">Cena 1 • 0:00 – 0:40</span>
+    <h3>Abertura, Problema e Arquitetura em Produção</h3>
+    <p><strong>Ação:</strong> Exibir o terminal com <code>docker compose -f docker-compose.prod.yml ps</code> e abrir <code>http://localhost:8082</code> na tela de login.</p>
+    <p><strong>Fala:</strong> Apresentar a dupla, o problema resolvido (multas NIC, custódia, revisões 10k km, combustível) e a arquitetura Docker (Nginx + FastAPI + Supabase) com dados sintéticos LGPD (VeloceTech).</p>
+  </div>
+
+  <div class="scene">
+    <span class="time">Cena 2 • 0:40 – 1:15</span>
+    <h3>Autenticação Real RBAC no Supabase</h3>
+    <p><strong>Ação:</strong> Entrar como <code>supervisor.frota@velocetech.com.br</code>.</p>
+    <p><strong>Fala:</strong> Explicar que a autenticação valida senha PBKDF2-SHA256 diretamente na tabela <code>tb_usuarios</code> no Supabase, sem fallbacks locais em memória.</p>
+  </div>
+
+  <div class="scene">
+    <span class="time">Cena 3 • 1:15 – 2:00</span>
+    <h3>Torre de Controle &amp; Gestão de Frotas</h3>
+    <p><strong>Ação:</strong> Navegar pelos cards do Dashboard (mapa das 17 bases, revisões, combustível, KPIs) e abrir <strong>Gestão de frotas → Status</strong> para mostrar a ficha de um veículo.</p>
+    <p><strong>Fala:</strong> Destacar o cálculo em tempo real nas views SQL do PostgreSQL gerenciado no Supabase.</p>
+  </div>
+
+  <div class="scene">
+    <span class="time">Cena 4 • 2:00 – 3:05</span>
+    <h3>Motor Anti-NIC &amp; Auditoria de Combustível</h3>
+    <p><strong>Ação:</strong> Abrir a aba <strong>Multas</strong>, testar <code>GET /api/v1/multas/identificar-condutor</code> em <code>http://localhost:8082/docs</code> (<code>placa=VLC0A01</code>) e depois exibir a aba <strong>Combustível</strong> com alertas anti-fraude.</p>
+    <p><strong>Fala:</strong> Explicar o cruzamento temporal via índice composto B-Tree em <code>tb_frota_custodias</code> e as regras anti-fraude de abastecimento.</p>
+  </div>
+
+  <div class="scene">
+    <span class="time">Cena 5 • 3:05 – 4:00</span>
+    <h3>Painel de TI &amp; Encerramento</h3>
+    <p><strong>Ação:</strong> Fazer login como <code>ti.admin@velocetech.com.br</code>, abrir <strong>Configurações → Painel TI</strong> e clicar em <strong>Reverificar Conexão</strong>.</p>
+    <p><strong>Fala:</strong> Mostrar o diagnóstico ao vivo do Supabase e encerrar citando o repositório publicado no GitHub e os testes automatizados.</p>
+  </div>
+</body>
+</html>

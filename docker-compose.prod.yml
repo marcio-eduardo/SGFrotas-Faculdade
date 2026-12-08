@@ -1,0 +1,75 @@
+# =====================================================================
+# SGFrotas-Facul-Prod - Docker Compose Produção (Nginx + FastAPI + Supabase)
+# Isolado do dev (8001/5175) e do sgfrotas corporativo: acesso unificado na porta 8082
+# =====================================================================
+
+name: sgfrotas-facul-prod
+
+services:
+  backend:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    container_name: sgfrotas_facul_prod_backend
+    restart: unless-stopped
+    env_file:
+      - path: .env
+        required: true
+    environment:
+      - POSTGRES_HOST=${POSTGRES_HOST}
+      - POSTGRES_PORT=${POSTGRES_PORT:-5432}
+      - POSTGRES_DB=${POSTGRES_DB:-postgres}
+      - POSTGRES_USER=${POSTGRES_USER:-postgres}
+      - POSTGRES_PASSWORD=${POSTGRES_PASSWORD}
+      - POSTGRES_SSLMODE=${POSTGRES_SSLMODE:-require}
+      - UVICORN_RELOAD=false
+      - UVICORN_WORKERS=2
+      - CORS_ORIGINS=http://localhost:8082,http://127.0.0.1:8082
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/health"]
+      interval: 10s
+      timeout: 5s
+      retries: 3
+      start_period: 8s
+    networks:
+      - sgfrotas_facul_prod_network
+
+  frontend:
+    build:
+      context: .
+      dockerfile: Dockerfile.prod
+      args:
+        VITE_API_URL: /api/v1
+    container_name: sgfrotas_facul_prod_frontend
+    restart: unless-stopped
+    ports:
+      - "8082:80"
+    depends_on:
+      backend:
+        condition: service_healthy
+    networks:
+      - sgfrotas_facul_prod_network
+
+  flyway:
+    image: flyway/flyway:10-alpine
+    container_name: sgfrotas_facul_prod_flyway
+    env_file:
+      - path: .env
+        required: true
+    environment:
+      - FLYWAY_URL=jdbc:postgresql://${POSTGRES_HOST}:${POSTGRES_PORT:-5432}/${POSTGRES_DB:-postgres}?sslmode=${POSTGRES_SSLMODE:-require}
+      - FLYWAY_USER=${POSTGRES_USER:-postgres}
+      - FLYWAY_PASSWORD=${POSTGRES_PASSWORD}
+    command: -configFiles=/flyway/conf/flyway.conf migrate
+    volumes:
+      - ./db/migrations:/flyway/sql
+      - ./db/flyway.conf:/flyway/conf/flyway.conf
+    profiles:
+      - tools
+    networks:
+      - sgfrotas_facul_prod_network
+
+networks:
+  sgfrotas_facul_prod_network:
+    name: sgfrotas_facul_prod_network
+    driver: bridge

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Relatório Final de Extensão — Tarefa 5 (SGFrotas)</title>
+  <style>
+    body { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; color: #0f172a; line-height: 1.6; max-width: 920px; margin: 40px auto; padding: 0 24px; background: #fff; }
+    h1, h2, h3 { color: #0b1120; margin-top: 26px; }
+    h2 { border-bottom: 1px solid #e2e8f0; padding-bottom: 6px; }
+    .meta { background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 10px; padding: 14px 18px; font-size: 14px; }
+    table { width: 100%; border-collapse: collapse; margin: 14px 0; font-size: 14px; }
+    th, td { border: 1px solid #cbd5e1; padding: 8px 10px; text-align: left; }
+    th { background: #f1f5f9; }
+    blockquote { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 12px 16px; border-radius: 6px; margin: 14px 0; }
+    code { font-family: "JetBrains Mono", Consolas, monospace; background: #f1f5f9; padding: 1px 5px; border-radius: 4px; font-size: 90%; }
+    @media print { body { margin: 16px; } }
+  </style>
+</head>
+<body>
+  <h1>Relatório Final de Extensão — Tarefa 5: Implantação, Entrega à Comunidade e Relatório de Extensão</h1>
+  <div class="meta">
+    <strong>Disciplina:</strong> SM262208 - 134498 - Projeto de Extensão de Computação Avançada<br/>
+    <strong>Projeto:</strong> SGFrotas — Sistema Integrado de Gestão de Frotas e Operações de Campo<br/>
+    <strong>Empresa Parceira (Contexto Anonimizado - LGPD):</strong> <em>VeloceTech Serviços Técnicos &amp; Conectividade S.A.</em> (17 Bases Regionais — <code>BOP-01</code> a <code>BOP-17</code>)<br/>
+    <strong>Alunos:</strong> Marcio da Silva Eduardo (Matrícula: <code>2013101545</code>) • Antônio Costa Gomes da Silva (Matrícula: <code>2024201078</code>)<br/>
+    <strong>Repositório:</strong> <a href="https://github.com/marcio-eduardo/SGFrotas-Faculdade">https://github.com/marcio-eduardo/SGFrotas-Faculdade</a><br/>
+    <strong>Data:</strong> Dezembro de 2026
+  </div>
+
+  <h2>1. Resumo Executivo</h2>
+  <p>O projeto <strong>SGFrotas</strong> consolida a entrega final da disciplina de extensão com empacotamento completo de produção em Docker (<strong>Nginx 1.27 + FastAPI/Uvicorn</strong>) na porta <code>8082</code>, persistência centralizada no <strong>Supabase PostgreSQL</strong> (sem dados mockados), material de apoio escrito e roteiro de vídeo demonstrativo, além da documentação de impacto e lições aprendidas.</p>
+
+  <h2>2. Entregáveis da Tarefa 5</h2>
+  <table>
+    <thead><tr><th>Entregável</th><th>Referência / Link</th><th>Status</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Sistema em Produção (Instalação Local Documentada)</strong></td><td><code>http://localhost:8082</code> (Swagger: <code>/docs</code>) • <code>docker-compose.prod.yml</code> • <a href="Guia_Implantacao_Producao_SGFrotas.html">Guia de Implantação</a></td><td>Construído e saudável (<code>healthy</code>)</td></tr>
+      <tr><td><strong>Material de Apoio (Manual do Usuário)</strong></td><td><a href="Manual_Usuario_SGFrotas.html">Manual_Usuario_SGFrotas.html</a></td><td>Concluído</td></tr>
+      <tr><td><strong>Material de Apoio (Roteiro de Vídeo 4 min)</strong></td><td><a href="Roteiro_Video_SGFrotas.html">Roteiro_Video_SGFrotas.html</a></td><td>Concluído</td></tr>
+      <tr><td><strong>Repositório GitHub</strong></td><td><a href="https://github.com/marcio-eduardo/SGFrotas-Faculdade">https://github.com/marcio-eduardo/SGFrotas-Faculdade</a></td><td>Publicado (LGPD)</td></tr>
+    </tbody>
+  </table>
+
+  <h2>3. Arquitetura de Produção Implantada</h2>
+  <ul>
+    <li><strong>Frontend Nginx (<code>sgfrotas_facul_prod_frontend</code> — <code>8082:80</code>):</strong> Multi-stage build Node 20 (<code>vite build</code> com 1.550 módulos) servido em Nginx Alpine com Gzip e proxy reverso para <code>/api/</code>, <code>/health</code> e <code>/docs</code>.</li>
+    <li><strong>Backend FastAPI (<code>sgfrotas_facul_prod_backend</code>):</strong> Uvicorn em modo produção (<code>UVICORN_RELOAD=false</code>, 2 workers), CORS configurável e tratamento global <code>HTTP 503</code> sanitizado para indisponibilidade do Supabase.</li>
+    <li><strong>Banco em Nuvem (Supabase + Flyway):</strong> Migrações idempotentes <code>V1</code>–<code>V5</code> com carga sintética VeloceTech.</li>
+  </ul>
+
+  <h2>4. Métricas Técnicas Observadas &amp; Modelo de Depoimento</h2>
+  <table>
+    <thead><tr><th>Verificação</th><th>Comando / Endpoint</th><th>Resultado Medido</th></tr></thead>
+    <tbody>
+      <tr><td>Containers de Produção</td><td><code>docker compose -f docker-compose.prod.yml ps</code></td><td>Frontend e Backend <code>healthy</code> na porta <code>8082</code></td></tr>
+      <tr><td>Frontend, Health &amp; Swagger</td><td><code>GET /</code>, <code>GET /health</code>, <code>GET /docs</code></td><td><code>200 OK</code> em todos os endpoints</td></tr>
+      <tr><td>Resiliência Sem Mocks</td><td><code>GET /api/v1/multas/identificar-condutor</code></td><td><code>HTTP 503</code> sanitizado quando o projeto gratuito do Supabase encontra-se pausado por inatividade</td></tr>
+      <tr><td>Testes Automatizados Backend</td><td><code>pytest</code> (5 suítes principais)</td><td><strong>49 / 49 PASSED</strong> em <code>0.52s</code></td></tr>
+      <tr><td>Design Tokens &amp; Build</td><td><code>npm run build</code></td><td><strong>51 arquivos OK</strong> • 1.550 módulos • JS <code>437.28 kB</code> (<code>111.76 kB</code> gzip)</td></tr>
+    </tbody>
+  </table>
+
+  <blockquote>
+    <strong>[MODELO ILUSTRATIVO PARA REVISÃO E VALIDAÇÃO DO PARTICIPANTE]</strong><br/>
+    <em>Por transparência acadêmica, o trecho abaixo serve como rascunho editável a ser validado e assinado pelo participante real após o teste assistido em <code>http://localhost:8082</code>:</em><br/><br/>
+    “A centralização das informações da frota em uma única interface reduziu drasticamente o tempo gasto para identificar quem estava com cada veículo na data e hora de uma autuação de trânsito. Antes era necessário cruzar manualmente planilhas e relatórios separados, aumentando o risco de multa NIC em dobro. Com o SGFrotas, o acompanhamento de custódias, revisões preventivas e alertas de abastecimento ficou direto e confiável.”<br/><br/>
+    <strong>Participante / Cargo:</strong> <em>_preencher após teste assistido_</em> • <strong>Tempo observado na tarefa Anti-NIC:</strong> <em>_preencher_</em>
+  </blockquote>
+
+  <h2>5. Impacto na Comunidade e Lições Aprendidas</h2>
+  <ul>
+    <li><strong>Impacto Operacional e Econômico:</strong> Redução do passivo de multas NIC via índice temporal em <code>tb_frota_custodias</code> e cumprimento preventivo dos ciclos de revisão de 10.000 km.</li>
+    <li><strong>Ética, Privacidade e LGPD:</strong> Governança sem rastreamento contínuo por GPS (protegendo o colaborador), base 100% sintética e isolamento de segredos via <code>.gitignore</code>.</li>
+    <li><strong>Lições Aprendidas:</strong> Necessidade de Session Pooler IPv4 em containers Docker para acessar o Supabase; importância de erros <code>HTTP 503</code> explícitos quando instâncias em nuvem hibernam; e simplicidade operacional ao unificar Frontend e Proxy de API em Nginx.</li>
+  </ul>
+
+  <p><strong>Marcio da Silva Eduardo</strong> (<code>2013101545</code>) • <strong>Antônio Costa Gomes da Silva</strong> (<code>2024201078</code>)</p>
+</body>
+</html>

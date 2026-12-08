@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Manual do Usuário — SGFrotas (VeloceTech)</title>
+  <style>
+    body { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; color: #0f172a; line-height: 1.6; max-width: 900px; margin: 40px auto; padding: 0 24px; background: #fff; }
+    h1, h2, h3 { color: #0b1120; margin-top: 24px; }
+    h2 { border-bottom: 1px solid #e2e8f0; padding-bottom: 6px; }
+    .meta { background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 10px; padding: 14px 18px; font-size: 14px; }
+    table { width: 100%; border-collapse: collapse; margin: 14px 0; font-size: 14px; }
+    th, td { border: 1px solid #cbd5e1; padding: 8px 10px; text-align: left; }
+    th { background: #f1f5f9; }
+    code { font-family: "JetBrains Mono", Consolas, monospace; background: #f1f5f9; padding: 1px 5px; border-radius: 4px; font-size: 90%; }
+    @media print { body { margin: 16px; } }
+  </style>
+</head>
+<body>
+  <h1>Manual do Usuário — SGFrotas (VeloceTech)</h1>
+  <div class="meta">
+    <strong>Disciplina:</strong> SM262208 - 134498 - Projeto de Extensão de Computação Avançada<br/>
+    <strong>Projeto:</strong> SGFrotas — Sistema Integrado de Gestão de Frotas e Operações de Campo<br/>
+    <strong>Alunos:</strong> Marcio da Silva Eduardo (2013101545) • Antônio Costa Gomes da Silva (2024201078)<br/>
+    <strong>Acesso em Produção Local:</strong> <code>http://localhost:8082</code>
+  </div>
+
+  <h2>1. Perfis de Acesso (RBAC — Base <code>tb_usuarios</code> no Supabase)</h2>
+  <table>
+    <thead>
+      <tr><th>Perfil</th><th>Papel</th><th>E-mail / Matrícula</th><th>Senha</th><th>Tela Inicial</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Supervisor de Frota</td><td><code>GESTOR_SUPERVISOR</code></td><td><code>supervisor.frota@velocetech.com.br</code> / <code>VLC-44105</code></td><td><code>veloce@2026</code></td><td>Dashboard Executivo</td></tr>
+      <tr><td>Técnico de Campo</td><td><code>TECNICO_OPERACIONAL</code></td><td><code>rafael.costa@velocetech.com.br</code> / <code>VLC-10492</code></td><td><code>veloce@2026</code></td><td>Meu Veículo</td></tr>
+      <tr><td>TI - Administrador</td><td><code>TI_ADMIN</code></td><td><code>ti.admin@velocetech.com.br</code> / <code>VLC-90812</code></td><td><code>veloce@2026</code></td><td>Dashboard + Painel TI</td></tr>
+    </tbody>
+  </table>
+
+  <h2>2. Acesso ao Sistema</h2>
+  <ol>
+    <li>Abra <code>http://localhost:8082</code> no navegador.</li>
+    <li>Informe e-mail ou matrícula e senha (ou clique nos botões de acesso rápido via Supabase na parte inferior da tela de login).</li>
+    <li>Por segurança (OWASP), a sessão expira automaticamente após <strong>15 minutos</strong> de inatividade.</li>
+    <li>Se o banco Supabase estiver pausado ou offline, a interface exibe um alerta explícito <em>HTTP 503</em> sem exibir dados simulados.</li>
+  </ol>
+
+  <h2>3. Módulos para Supervisores e Gestores</h2>
+  <ul>
+    <li><strong>Dashboard:</strong> Mapa regional das 17 bases operacionais (<code>BOP-01</code> a <code>BOP-17</code>), conformidade de revisões (ciclos de 10.000 km), distribuição de combustível e KPIs em tempo real.</li>
+    <li><strong>Gestão de frotas (Status / Prazos / Manutenção):</strong> Pesquisa por placa, condutor ou base; acompanhamento contratual e alertas preventivos de revisão via <code>vw_frota_alertas_manutencao</code>.</li>
+    <li><strong>Combustível:</strong> Auditoria de abastecimentos (<code>tb_valecard_transacoes</code>), fila de alertas anti-fraude (<code>TANQUE_EXCEDENTE</code>, <code>DESVIO_EFICIENCIA</code>) com justificativa e bloqueio preventivo na bomba.</li>
+    <li><strong>Multas (Anti-NIC):</strong> Listagem de autos pendentes ordenados por prazo fatal e identificação temporal automática do condutor responsável (<code>GET /api/v1/multas/identificar-condutor</code>).</li>
+  </ul>
+
+  <h2>4. Portal do Técnico de Campo</h2>
+  <p>Ao entrar com perfil operacional, o técnico visualiza apenas seu menu enxuto: <strong>Meu Veículo</strong>, <strong>Checklist 360°</strong>, <strong>Sinistros</strong>, <strong>Combustível</strong>, <strong>Notificações</strong> e <strong>Central de ajuda</strong>.</p>
+
+  <h2>5. Painel TI (<code>TI_ADMIN</code>)</h2>
+  <p>Em <strong>Configurações → Painel TI</strong>, o administrador verifica em tempo real a saúde da API (<code>GET /health</code>), conectividade com o Supabase (<code>SELECT 1</code>), configuração da integração KissAPI e histórico de operações da sessão.</p>
+</body>
+</html>

@@ -68,6 +68,8 @@ tokens.json
 # --- Pasta de referência local, Markdowns & dumps/backups ---
 novo/
 *.md
+!docs/CienciaDados/**/*.md
+!docs/CienciaDados/*.md
 *.dump
 *.backup
 *.sqlite3
@@ -97,6 +99,11 @@ docs/Analise de requisitos/
 docs/HTML Legado/
 docs/Scrum/
 docs/Scketch/
+
+# --- Ciência de Dados (2026.2): Ignorar brutos pesados (>50 MB) e pastas locais de upload ---
+docs/CienciaDados/02_dados_brutos/arquivos/
+docs/CienciaDados/06_pacote_envio_ava/
+docs/CienciaDados/Entrega/
 
 # --- Sistema Operacional & IDEs ---
 .DS_Store

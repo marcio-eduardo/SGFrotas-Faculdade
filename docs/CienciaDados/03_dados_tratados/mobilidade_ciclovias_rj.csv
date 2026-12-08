@@ -1,0 +1,496 @@
+id_trecho,status,fluxo,extensao_m,latitude_ref,longitude_ref,dist_rio_comprido_km,raio_8km_entorno
+1,Implantada,Bidirecional,998.54,-22.885254,-43.669004,47.52,False
+2,Implantada,Bidirecional,333.07,-22.951353,-43.650241,45.4,False
+3,Implantada,Bidirecional,554.25,-22.874977,-43.457006,26.26,False
+4,Implantada,Bidirecional,2042.63,-22.891926,-43.593662,39.77,False
+5,Implantada,Bidirecional,1626.39,-22.873376,-43.676142,48.4,False
+6,Implantada,Bidirecional,711.38,-22.912112,-43.687229,49.17,False
+7,Implantada,Bidirecional,147.23,-22.914191,-43.686131,49.05,False
+8,Implantada,Bidirecional,276.41,-22.890239,-43.599135,40.35,False
+9,Implantada,Bidirecional,589.89,-22.993945,-43.593557,40.18,False
+10,Implantada,Bidirecional,669.32,-22.989453,-43.689,49.75,False
+24,Implantada,Bidirecional,1387.12,-22.880322,-43.478541,28.29,False
+61,Implantada,"Unidirecional, no fluxo dos automóveis",612.02,-22.975093,-43.706381,51.34,False
+11,Implantada,Bidirecional,1652.14,-22.990171,-43.660171,46.84,False
+12,Implantada,"Unidirecional, no fluxo dos automóveis",320.89,-22.879593,-43.465422,26.99,False
+13,Implantada,Não identificado,381.42,-22.934762,-43.578182,37.97,False
+14,Implantada,Bidirecional,1405.21,-22.870107,-43.463654,27.05,False
+15,Implantada,Bidirecional,348.97,-22.872013,-43.449293,25.57,False
+16,Implantada,Não identificado,299.35,-22.869796,-43.449755,25.68,False
+17,Implantada,Bidirecional,71.16,-22.869261,-43.450128,25.73,False
+18,Implantada,"Unidirecional, no fluxo dos automóveis",1263.53,-22.888832,-43.467495,27.01,False
+19,Implantada,"Unidirecional, no fluxo dos automóveis",1259.83,-22.892907,-43.478952,28.1,False
+20,Implantada,Bidirecional,1621.45,-22.902145,-43.548629,35.07,False
+21,Implantada,Bidirecional,754.26,-22.906782,-43.58298,38.54,False
+22,Implantada,Bidirecional,1007.99,-22.905393,-43.575883,37.82,False
+23,Implantada,Bidirecional,588.74,-22.903534,-43.566265,36.86,False
+25,Implantada,Bidirecional,914.23,-22.894137,-43.536176,33.89,False
+26,Implantada,Bidirecional,2699.56,-22.891774,-43.528168,33.11,False
+27,Implantada,Bidirecional,199.41,-22.89685,-43.612897,41.68,False
+28,Implantada,Bidirecional,123.98,-22.891311,-43.608348,41.27,False
+29,Implantada,Bidirecional,887.24,-22.916756,-43.633275,43.63,False
+30,Implantada,Bidirecional,458.75,-22.952114,-43.647207,45.1,False
+31,Implantada,Bidirecional,153.74,-22.914052,-43.629229,43.22,False
+32,Implantada,Bidirecional,2488.02,-22.897338,-43.613183,41.7,False
+33,Implantada,Bidirecional,1938.56,-22.897723,-43.67803,48.32,False
+34,Implantada,Não identificado,244.11,-22.9021,-43.558826,36.11,False
+57,Implantada,"Unidirecional, no fluxo dos automóveis",220.34,-22.989019,-43.691027,49.95,False
+58,Implantada,"Unidirecional, no fluxo dos automóveis",222.61,-22.98901,-43.69105,49.95,False
+88,Implantada,Não identificado,188.08,-22.958304,-43.385623,18.52,False
+35,Implantada,Bidirecional,4276.17,-22.91018,-43.693747,49.85,False
+36,Implantada,Bidirecional,494.56,-22.89402,-43.67534,48.08,False
+37,Implantada,"Unidirecional, no fluxo dos automóveis",74.5,-22.913735,-43.684894,48.92,False
+38,Implantada,Bidirecional,4.6,-22.915419,-43.629102,43.21,False
+39,Implantada,Bidirecional,3589.75,-22.909265,-43.597208,39.97,False
+40,Implantada,Não identificado,157.34,-22.912468,-43.680171,48.45,False
+41,Implantada,Bidirecional,269.64,-22.913399,-43.68462,48.9,False
+42,Implantada,Bidirecional,348.97,-22.912426,-43.682389,48.67,False
+43,Implantada,Bidirecional,755.1,-22.90163,-43.556504,35.88,False
+59,Implantada,Bidirecional,529.23,-22.984664,-43.695229,50.32,False
+60,Implantada,Bidirecional,660.65,-22.989019,-43.691027,49.95,False
+44,Implantada,Bidirecional,1853.87,-22.929629,-43.55459,35.55,False
+45,Implantada,Bidirecional,2174.89,-22.947904,-43.561219,36.28,False
+46,Implantada,Bidirecional,1849.28,-22.955719,-43.577069,37.96,False
+47,Implantada,Bidirecional,244.59,-22.989183,-43.592819,40.01,False
+48,Implantada,Bidirecional,1713.76,-22.932771,-43.574668,37.6,False
+49,Implantada,Bidirecional,983.73,-23.007814,-43.5481,35.95,False
+50,Implantada,Bidirecional,367.24,-22.964233,-43.647762,45.25,False
+51,Implantada,Bidirecional,403.63,-22.910392,-43.583313,38.55,False
+52,Implantada,Não identificado,395.0,-22.909579,-43.595342,39.78,False
+53,Implantada,Bidirecional,249.09,-22.913501,-43.679782,48.4,False
+54,Implantada,Bidirecional,176.8,-22.994263,-43.596245,40.45,False
+55,Implantada,"Unidirecional, no fluxo dos automóveis",197.86,-22.994143,-43.596851,40.51,False
+56,Implantada,"Unidirecional, no fluxo dos automóveis",151.97,-22.993987,-43.598691,40.69,False
+480,Implantada,Bidirecional,179.52,-23.000654,-43.340803,15.79,False
+62,Implantada,Bidirecional,1357.34,-22.985835,-43.700025,50.82,False
+63,Implantada,Bidirecional,6275.94,-22.968032,-43.621549,42.62,False
+64,Implantada,Bidirecional,1377.86,-22.891927,-43.608762,41.31,False
+151,Implantada,Bidirecional,241.61,-22.89174,-43.290813,9.5,False
+65,Implantada,Bidirecional,4061.46,-22.951498,-43.642826,44.65,False
+66,Implantada,Bidirecional,5402.25,-22.911947,-43.679273,48.36,False
+67,Implantada,Bidirecional,269.14,-22.919921,-43.682112,48.62,False
+68,Implantada,Bidirecional,495.95,-22.912112,-43.687229,49.17,False
+69,Implantada,Bidirecional,1709.33,-22.87031,-43.650506,45.85,False
+70,Implantada,Bidirecional,320.56,-22.900236,-43.549298,35.16,False
+71,Implantada,Não identificado,517.16,-22.915846,-43.683968,48.82,False
+72,Implantada,Bidirecional,3778.26,-22.874726,-43.449529,25.52,False
+73,Implantada,Não identificado,37.72,-22.965775,-43.645549,45.04,False
+74,Implantada,Bidirecional,720.25,-22.942372,-43.384231,18.16,False
+75,Implantada,"Unidirecional, no fluxo dos automóveis",628.56,-22.898149,-43.342269,14.23,False
+76,Implantada,"Unidirecional, no fluxo dos automóveis",444.82,-22.900202,-43.343026,14.25,False
+77,Implantada,"Unidirecional, no fluxo dos automóveis",744.21,-22.892373,-43.348119,14.98,False
+78,Implantada,Bidirecional,1439.15,-22.916185,-43.394648,19.22,False
+79,Implantada,Bidirecional,920.48,-22.932071,-43.384048,18.08,False
+80,Implantada,Bidirecional,1395.86,-22.938279,-43.397638,19.5,False
+81,Implantada,"Unidirecional, no fluxo dos automóveis",2930.27,-22.814565,-43.32649,17.64,False
+82,Implantada,Não identificado,1411.62,-22.823367,-43.351885,18.91,False
+83,Implantada,Bidirecional,739.05,-22.918587,-43.384532,18.17,False
+84,Implantada,Bidirecional,676.44,-22.898445,-43.349736,14.97,False
+85,Implantada,"Unidirecional, isolada em relação a via pública",443.37,-22.892932,-43.347115,14.86,False
+86,Implantada,Bidirecional,773.94,-22.894102,-43.355645,15.67,False
+87,Implantada,Bidirecional,1656.83,-22.884196,-43.367343,17.12,False
+89,Implantada,Bidirecional,260.54,-22.805619,-43.210806,13.75,False
+90,Implantada,"Unidirecional, no fluxo dos automóveis",515.25,-22.805635,-43.210905,13.75,False
+91,Implantada,Bidirecional,1066.17,-22.948859,-43.384327,18.24,False
+92,Implantada,"Unidirecional, no fluxo dos automóveis",456.27,-22.952907,-43.387133,18.58,False
+93,Implantada,Bidirecional,302.2,-22.911932,-43.627603,43.07,False
+94,Implantada,Bidirecional,17.07,-22.915241,-43.628764,43.17,False
+95,Implantada,"Unidirecional, no fluxo dos automóveis",581.63,-22.959498,-43.391106,19.1,False
+96,Implantada,Bidirecional,1210.21,-22.870195,-43.339955,15.07,False
+97,Implantada,Bidirecional,208.62,-22.846563,-43.361627,18.27,False
+98,Implantada,Bidirecional,2366.44,-22.862628,-43.346492,16.05,False
+99,Implantada,Não identificado,260.03,-22.863176,-43.372487,18.43,False
+100,Implantada,Não identificado,253.44,-22.863176,-43.372487,18.43,False
+101,Implantada,Não identificado,157.93,-22.863827,-43.372848,18.43,False
+102,Implantada,Bidirecional,193.37,-22.853393,-43.232673,8.82,False
+103,Implantada,Bidirecional,546.98,-22.854857,-43.372213,18.79,False
+104,Implantada,Bidirecional,460.87,-22.854939,-43.372294,18.79,False
+105,Implantada,Bidirecional,182.89,-22.859042,-43.37158,18.53,False
+106,Implantada,Bidirecional,648.25,-22.860402,-43.370651,18.38,False
+107,Implantada,"Unidirecional, no fluxo dos automóveis",627.3,-22.898178,-43.342292,14.23,False
+108,Implantada,"Unidirecional, no fluxo dos automóveis",584.35,-22.893112,-43.346772,14.82,False
+109,Implantada,Bidirecional,40.5,-22.892932,-43.347115,14.86,False
+110,Implantada,Bidirecional,74.94,-22.8894,-43.345082,14.77,False
+111,Implantada,"Unidirecional, no fluxo dos automóveis",211.17,-22.89769,-43.346409,14.65,False
+112,Implantada,Bidirecional,158.32,-22.948282,-43.393823,19.2,False
+113,Implantada,Bidirecional,319.77,-22.947902,-43.396747,19.49,False
+114,Implantada,Bidirecional,338.89,-22.93257,-43.393877,19.09,False
+115,Implantada,Bidirecional,1450.45,-22.935489,-43.393206,19.03,False
+116,Implantada,Não identificado,734.66,-22.948292,-43.390282,18.84,False
+117,Implantada,"Unidirecional, no fluxo dos automóveis",199.69,-22.953581,-43.387309,18.61,False
+118,Implantada,"Unidirecional, no contra fluxo dos automóveis",52.02,-22.957817,-43.383357,18.29,False
+119,Implantada,Bidirecional,268.75,-22.914945,-43.380777,17.82,False
+120,Implantada,"Unidirecional, no contra fluxo dos automóveis",581.63,-22.959469,-43.391115,19.1,False
+121,Implantada,"Unidirecional, no fluxo dos automóveis",441.15,-22.952537,-43.388144,18.68,False
+122,Implantada,Não identificado,601.02,-22.95793,-43.383804,18.33,False
+123,Implantada,"Unidirecional, no fluxo dos automóveis",244.99,-22.950556,-43.382846,18.11,False
+124,Implantada,Não identificado,152.86,-22.956843,-43.384686,18.4,False
+125,Implantada,"Unidirecional, no fluxo dos automóveis",214.16,-22.915628,-43.232073,2.94,True
+126,Implantada,Bidirecional,224.64,-22.94985,-43.561727,36.35,False
+127,Implantada,Não identificado,457.77,-22.911658,-43.226355,2.75,True
+128,Implantada,Bidirecional,303.16,-22.899438,-43.205148,3.32,True
+129,Implantada,Bidirecional,409.56,-22.915575,-43.228228,2.61,True
+130,Implantada,"Unidirecional, no fluxo dos automóveis",1396.03,-22.845835,-43.285429,12.24,False
+131,Implantada,Bidirecional,66.34,-22.805215,-43.211003,13.79,False
+207,Implantada,"Unidirecional, no fluxo dos automóveis",324.37,-22.964579,-43.191647,4.25,True
+208,Implantada,"Unidirecional, no fluxo dos automóveis",409.67,-22.962054,-43.177067,4.8,True
+132,Implantada,Bidirecional,823.67,-22.794817,-43.202626,14.95,False
+133,Implantada,Não identificado,124.86,-22.898509,-43.200026,3.5,True
+134,Implantada,Bidirecional,1020.63,-22.898297,-43.208823,3.44,True
+135,Implantada,Bidirecional,930.78,-22.803159,-43.180471,14.29,False
+136,Implantada,"Unidirecional, no fluxo dos automóveis",533.8,-22.920881,-43.267554,6.22,True
+137,Implantada,Bidirecional,260.8,-22.914735,-43.229045,2.73,True
+138,Implantada,Não identificado,213.4,-22.911805,-43.233562,3.3,True
+139,Implantada,"Unidirecional, no fluxo dos automóveis",643.73,-22.914626,-43.229903,2.81,True
+140,Implantada,"Unidirecional, no fluxo dos automóveis",104.69,-22.896346,-43.196447,3.83,True
+141,Implantada,Bidirecional,1123.42,-22.903134,-43.302885,10.19,False
+142,Implantada,Não identificado,328.78,-22.913518,-43.231143,2.99,True
+143,Implantada,Não identificado,230.07,-22.895999,-43.203048,3.72,True
+144,Implantada,"Unidirecional, no fluxo dos automóveis",581.87,-22.923329,-43.263987,5.82,True
+145,Implantada,Não identificado,565.99,-22.905096,-43.207843,2.68,True
+146,Implantada,Não identificado,699.87,-22.890354,-43.248341,6.02,True
+147,Implantada,"Unidirecional, no fluxo dos automóveis",277.08,-22.922741,-43.264888,5.92,True
+148,Implantada,Não identificado,76.72,-22.900385,-43.206614,3.21,True
+149,Implantada,Bidirecional,781.75,-22.887518,-43.246349,6.11,True
+150,Implantada,Bidirecional,377.72,-22.893699,-43.289725,9.3,False
+209,Implantada,Bidirecional,505.84,-22.97728,-43.188704,5.68,True
+152,Implantada,Não identificado,687.12,-22.910614,-43.232103,3.26,True
+153,Implantada,Bidirecional,245.21,-22.891076,-43.29296,9.73,False
+154,Implantada,Bidirecional,647.21,-22.85795,-43.23121,8.29,False
+155,Implantada,Bidirecional,501.16,-22.849661,-43.235138,9.29,False
+156,Implantada,Bidirecional,360.99,-22.861019,-43.227162,7.85,True
+157,Implantada,Bidirecional,209.13,-22.862225,-43.221177,7.58,True
+158,Implantada,Bidirecional,808.32,-22.843024,-43.233981,9.96,False
+159,Implantada,Bidirecional,167.7,-22.864348,-43.219837,7.32,True
+160,Implantada,Bidirecional,484.77,-22.840693,-43.236896,10.3,False
+161,Implantada,Bidirecional,670.53,-22.843341,-43.233658,9.92,False
+162,Implantada,Bidirecional,490.07,-22.919203,-43.233755,2.91,True
+163,Implantada,Bidirecional,443.42,-22.882212,-43.250121,6.81,True
+164,Implantada,Bidirecional,47.52,-22.88252,-43.249818,6.77,True
+165,Implantada,"Unidirecional, no fluxo dos automóveis",319.52,-22.816573,-43.186689,12.71,False
+166,Implantada,Bidirecional,1537.06,-22.820363,-43.18214,12.38,False
+210,Implantada,"Unidirecional, no fluxo dos automóveis",341.0,-22.967276,-43.189536,4.61,True
+211,Implantada,"Unidirecional, no fluxo dos automóveis",550.02,-22.972273,-43.19188,5.05,True
+212,Implantada,"Unidirecional, no fluxo dos automóveis",269.24,-22.979158,-43.189344,5.85,True
+213,Implantada,"Unidirecional, no fluxo dos automóveis",477.7,-22.968757,-43.180753,5.18,True
+214,Implantada,"Unidirecional, no fluxo dos automóveis",457.47,-22.966637,-43.185215,4.74,True
+167,Implantada,"Unidirecional, no fluxo dos automóveis",1609.54,-22.796925,-43.19238,14.79,False
+168,Implantada,Bidirecional,962.39,-22.843341,-43.233658,9.92,False
+169,Implantada,Bidirecional,141.14,-22.846115,-43.238033,9.76,False
+170,Implantada,Bidirecional,648.22,-22.843024,-43.233981,9.96,False
+171,Implantada,Bidirecional,2436.32,-22.947396,-43.577025,37.89,False
+172,Implantada,"Unidirecional, no fluxo dos automóveis",160.56,-22.818677,-43.188187,12.45,False
+173,Implantada,"Unidirecional, no fluxo dos automóveis",241.72,-22.805682,-43.179812,14.03,False
+174,Implantada,"Unidirecional, no fluxo dos automóveis",7126.14,-22.803404,-43.179076,14.29,False
+175,Implantada,"Unidirecional, no fluxo dos automóveis",197.07,-22.804328,-43.181324,14.15,False
+176,Implantada,Bidirecional,784.59,-22.891571,-43.29458,9.85,False
+177,Implantada,"Unidirecional, no fluxo dos automóveis",399.26,-22.923693,-43.267226,6.15,True
+178,Implantada,Bidirecional,241.22,-22.895306,-43.291872,9.43,False
+179,Implantada,Não identificado,203.75,-22.919049,-43.234171,2.96,True
+180,Implantada,Bidirecional,84.1,-22.894326,-43.290187,9.32,False
+181,Implantada,"Unidirecional, no fluxo dos automóveis",428.19,-22.918885,-43.234289,2.98,True
+182,Implantada,Bidirecional,1030.07,-22.916301,-43.228749,2.61,True
+183,Implantada,Não identificado,96.55,-22.915575,-43.228228,2.61,True
+184,Implantada,Não identificado,497.66,-22.900646,-43.208208,3.18,True
+185,Implantada,"Unidirecional, no fluxo dos automóveis",420.78,-22.821956,-43.189509,12.07,False
+186,Implantada,"Unidirecional, no fluxo dos automóveis",2139.82,-22.80558,-43.208711,13.75,False
+187,Implantada,Bidirecional,3011.86,-22.987114,-43.591986,39.89,False
+188,Implantada,Bidirecional,425.15,-22.796925,-43.19238,14.79,False
+215,Implantada,"Unidirecional, no fluxo dos automóveis",97.39,-22.966303,-43.181362,4.91,True
+216,Implantada,"Unidirecional, no fluxo dos automóveis",440.31,-22.969374,-43.181758,5.18,True
+189,Implantada,Bidirecional,632.38,-22.796348,-43.207778,14.78,False
+190,Implantada,"Unidirecional, no fluxo dos automóveis",1183.08,-22.804668,-43.211173,13.86,False
+191,Implantada,Bidirecional,67.79,-22.913832,-43.629437,43.25,False
+192,Implantada,Bidirecional,3363.73,-22.915409,-43.629058,43.2,False
+193,Implantada,Bidirecional,197.71,-22.839901,-43.238208,10.42,False
+194,Implantada,Bidirecional,39.63,-22.839655,-43.228188,10.18,False
+195,Implantada,Bidirecional,382.27,-22.854862,-43.231683,8.63,False
+196,Implantada,"Unidirecional, no fluxo dos automóveis",632.75,-22.930947,-43.189703,1.83,True
+197,Implantada,Bidirecional,820.33,-22.966597,-43.219597,4.34,True
+198,Implantada,Bidirecional,362.38,-22.979037,-43.231846,6.07,True
+199,Implantada,Bidirecional,131.5,-22.96337,-43.204403,3.81,True
+200,Implantada,Não identificado,249.22,-22.942117,-43.1806,3.1,True
+201,Implantada,Bidirecional,593.22,-22.906399,-43.177209,4.01,True
+202,Implantada,Bidirecional,208.16,-22.911887,-43.172606,4.06,True
+203,Implantada,Bidirecional,488.96,-22.913421,-43.168653,4.35,True
+204,Implantada,"Unidirecional, no fluxo dos automóveis",530.05,-22.963187,-43.174716,5.05,True
+205,Implantada,Bidirecional,649.38,-22.910453,-43.173658,4.05,True
+206,Implantada,"Unidirecional, no fluxo dos automóveis",117.88,-22.966645,-43.188916,4.57,True
+217,Implantada,Bidirecional,954.58,-22.951327,-43.175049,4.13,True
+218,Implantada,Bidirecional,64.22,-22.964722,-43.179726,4.86,True
+219,Implantada,"Unidirecional, no fluxo dos automóveis",216.45,-22.964819,-43.182732,4.7,True
+220,Implantada,"Unidirecional, no fluxo dos automóveis",196.41,-22.968019,-43.185482,4.87,True
+221,Implantada,Bidirecional,583.29,-22.956619,-43.191857,3.44,True
+222,Implantada,"Unidirecional, no fluxo dos automóveis",411.08,-22.972472,-43.191551,5.08,True
+223,Implantada,"Unidirecional, no fluxo dos automóveis",848.44,-22.96992,-43.183989,5.12,True
+224,Implantada,Bidirecional,200.32,-22.973148,-43.188453,5.26,True
+225,Implantada,"Unidirecional, no fluxo dos automóveis",544.47,-22.975433,-43.18765,5.52,True
+226,Implantada,"Unidirecional, no fluxo dos automóveis",164.25,-22.94366,-43.183662,2.92,True
+227,Implantada,"Unidirecional, no fluxo dos automóveis",172.32,-22.947666,-43.184162,3.15,True
+228,Implantada,Bidirecional,147.63,-22.986715,-43.198756,6.45,True
+229,Implantada,Bidirecional,2152.02,-22.986337,-43.215515,6.4,True
+230,Implantada,Bidirecional,1296.56,-22.988523,-43.227369,6.9,True
+231,Implantada,Bidirecional,564.6,-22.97144,-43.191392,4.97,True
+232,Implantada,Bidirecional,216.83,-22.960934,-43.203747,3.55,True
+233,Implantada,Bidirecional,304.94,-22.968039,-43.187904,4.76,True
+234,Implantada,Bidirecional,228.38,-22.969637,-43.190319,4.82,True
+235,Implantada,Bidirecional,251.12,-22.950076,-43.176932,3.89,True
+236,Implantada,Bidirecional,63.02,-22.962417,-43.203757,3.71,True
+237,Implantada,Bidirecional,104.34,-22.961875,-43.203766,3.65,True
+238,Implantada,Bidirecional,308.72,-22.960138,-43.2025,3.47,True
+239,Implantada,Bidirecional,346.52,-22.956612,-43.191844,3.44,True
+240,Implantada,"Unidirecional, no fluxo dos automóveis",191.33,-22.955379,-43.188872,3.48,True
+241,Implantada,Bidirecional,99.23,-22.952115,-43.182272,3.63,True
+242,Implantada,Bidirecional,512.32,-22.955823,-43.185052,3.74,True
+243,Implantada,"Unidirecional, no fluxo dos automóveis",67.12,-22.952006,-43.183936,3.5,True
+244,Implantada,Bidirecional,340.96,-22.956959,-43.188126,3.67,True
+245,Implantada,"Unidirecional, no fluxo dos automóveis",1020.5,-22.964375,-43.190487,4.28,True
+246,Implantada,"Unidirecional, no fluxo dos automóveis",335.9,-22.957984,-43.191212,3.61,True
+247,Implantada,Bidirecional,251.61,-22.961151,-43.190767,3.94,True
+248,Implantada,"Unidirecional, no fluxo dos automóveis",276.13,-22.972475,-43.187977,5.21,True
+249,Implantada,"Unidirecional, no fluxo dos automóveis",107.95,-22.969204,-43.183258,5.09,True
+250,Implantada,Bidirecional,43.58,-22.964375,-43.190487,4.28,True
+251,Implantada,Bidirecional,1005.21,-22.964702,-43.190647,4.3,True
+252,Implantada,"Unidirecional, no fluxo dos automóveis",442.03,-22.975996,-43.189135,5.53,True
+253,Implantada,"Unidirecional, no fluxo dos automóveis",116.25,-22.965397,-43.183674,4.7,True
+254,Implantada,"Unidirecional, no fluxo dos automóveis",314.22,-22.966679,-43.177167,5.19,True
+255,Implantada,"Unidirecional, no fluxo dos automóveis",129.67,-22.968156,-43.179772,5.18,True
+256,Implantada,"Unidirecional, no fluxo dos automóveis",196.65,-22.968652,-43.18738,4.84,True
+257,Implantada,"Unidirecional, no fluxo dos automóveis",287.85,-22.963551,-43.177581,4.89,True
+258,Implantada,"Unidirecional, no fluxo dos automóveis",157.82,-22.962054,-43.177067,4.8,True
+259,Implantada,"Unidirecional, no fluxo dos automóveis",609.29,-22.978581,-43.191894,5.71,True
+260,Implantada,Bidirecional,482.11,-22.910453,-43.173658,4.05,True
+261,Implantada,Bidirecional,5009.51,-22.939243,-43.169768,4.02,True
+262,Implantada,Não identificado,203.37,-22.913603,-43.17061,4.16,True
+263,Implantada,Bidirecional,422.66,-22.953717,-43.178627,4.02,True
+264,Implantada,Bidirecional,179.81,-22.951327,-43.175049,4.13,True
+265,Implantada,Bidirecional,140.33,-22.911389,-43.17516,3.86,True
+266,Implantada,Bidirecional,4077.27,-22.965136,-43.173084,5.32,True
+267,Implantada,"Unidirecional, no fluxo dos automóveis",546.73,-22.958847,-43.17697,4.54,True
+268,Implantada,Bidirecional,87.82,-22.952507,-43.176178,4.12,True
+269,Implantada,Bidirecional,232.7,-22.952946,-43.176567,4.12,True
+270,Implantada,Bidirecional,674.23,-22.986125,-43.188628,6.61,True
+271,Implantada,Bidirecional,686.85,-22.952006,-43.183936,3.5,True
+272,Implantada,Bidirecional,162.77,-22.963324,-43.191459,4.13,True
+273,Implantada,"Unidirecional, no fluxo dos automóveis",255.25,-22.965216,-43.179398,4.93,True
+274,Implantada,Bidirecional,252.89,-22.949282,-43.179849,3.6,True
+275,Implantada,Bidirecional,1171.23,-22.94353,-43.176739,3.53,True
+276,Implantada,Bidirecional,319.09,-22.949282,-43.179849,3.6,True
+277,Implantada,"Unidirecional, no fluxo dos automóveis",251.27,-22.966333,-43.190092,4.49,True
+278,Implantada,"Unidirecional, no fluxo dos automóveis",88.61,-22.976174,-43.19349,5.41,True
+279,Implantada,"Unidirecional, no fluxo dos automóveis",84.6,-22.972045,-43.18999,5.09,True
+280,Implantada,"Unidirecional, no fluxo dos automóveis",309.41,-22.966771,-43.190667,4.52,True
+281,Implantada,Bidirecional,859.07,-22.933414,-43.184698,2.38,True
+282,Implantada,Bidirecional,229.08,-22.940724,-43.182503,2.86,True
+283,Implantada,Bidirecional,69.47,-22.942117,-43.1806,3.1,True
+284,Implantada,Bidirecional,4430.63,-22.915979,-43.624936,42.78,False
+285,Implantada,"Unidirecional, no fluxo dos automóveis",475.4,-22.943675,-43.185092,2.8,True
+286,Implantada,Bidirecional,149.98,-22.942162,-43.182479,2.94,True
+287,Implantada,"Unidirecional, no fluxo dos automóveis",85.07,-22.930937,-43.174504,3.38,True
+288,Implantada,Bidirecional,207.66,-22.94366,-43.183662,2.92,True
+289,Implantada,"Unidirecional, no fluxo dos automóveis",329.39,-22.929881,-43.177584,3.06,True
+290,Implantada,"Unidirecional, no fluxo dos automóveis",1082.22,-22.933015,-43.17428,3.43,True
+291,Implantada,Bidirecional,1033.39,-22.97839,-43.22475,5.74,True
+292,Implantada,Bidirecional,210.95,-22.978811,-43.228711,5.93,True
+293,Implantada,Bidirecional,224.95,-22.984785,-43.215818,6.24,True
+294,Implantada,Bidirecional,109.83,-22.982836,-43.215214,6.01,True
+295,Implantada,Bidirecional,678.87,-22.972428,-43.224527,5.11,True
+296,Implantada,Bidirecional,79.63,-22.977612,-43.226397,5.72,True
+297,Implantada,Bidirecional,145.24,-22.986083,-43.215814,6.38,True
+298,Implantada,Bidirecional,62.27,-22.986012,-43.215218,6.36,True
+299,Implantada,Bidirecional,3189.36,-22.879951,-43.506942,31.16,False
+300,Implantada,Bidirecional,85.27,-22.847039,-43.360979,18.19,False
+301,Implantada,"Unidirecional, no fluxo dos automóveis",364.07,-23.020881,-43.453835,27.2,False
+302,Implantada,"Unidirecional, no fluxo dos automóveis",792.72,-22.917819,-43.264394,5.96,True
+315,Implantada,"Unidirecional, no fluxo dos automóveis",483.79,-23.019508,-43.450782,26.85,False
+316,Implantada,Bidirecional,48.92,-23.013235,-43.298137,13.17,False
+364,Implantada,"Unidirecional, no fluxo dos automóveis",896.2,-22.967136,-43.186197,4.75,True
+475,Implantada,"Unidirecional, no fluxo dos automóveis",530.89,-22.985203,-43.207211,6.22,True
+303,Implantada,Bidirecional,917.07,-23.03238,-43.471026,29.31,False
+304,Implantada,"Unidirecional, no fluxo dos automóveis",1606.44,-23.030743,-43.471926,29.33,False
+305,Implantada,Bidirecional,934.01,-22.962512,-43.356951,15.74,False
+306,Implantada,Bidirecional,1399.09,-22.972346,-43.362898,16.62,False
+307,Implantada,"Unidirecional, no fluxo dos automóveis",2944.67,-23.033348,-43.492238,31.36,False
+308,Implantada,Bidirecional,130.69,-23.033632,-43.491942,31.35,False
+309,Implantada,"Unidirecional, no fluxo dos automóveis",718.22,-23.022152,-43.465594,28.37,False
+310,Implantada,Bidirecional,294.68,-23.031061,-43.476775,29.8,False
+311,Implantada,"Unidirecional, no fluxo dos automóveis",496.72,-23.020692,-43.458721,27.66,False
+312,Implantada,Bidirecional,121.46,-23.002176,-43.274983,10.66,False
+313,Implantada,Bidirecional,1663.51,-22.998586,-43.255472,9.14,False
+314,Implantada,Bidirecional,1517.13,-23.008605,-43.439176,25.31,False
+317,Implantada,Bidirecional,944.08,-23.014658,-43.463816,27.91,False
+318,Implantada,Bidirecional,1839.9,-22.973621,-43.328749,13.36,False
+319,Implantada,Bidirecional,1806.38,-23.011575,-43.290778,12.51,False
+320,Implantada,"Unidirecional, no fluxo dos automóveis",130.36,-23.015074,-43.463989,27.94,False
+321,Implantada,Bidirecional,354.97,-23.031183,-43.481117,30.22,False
+322,Implantada,"Unidirecional, no fluxo dos automóveis",90.19,-23.030832,-43.472667,29.4,False
+365,Implantada,"Unidirecional, no fluxo dos automóveis",116.06,-22.930174,-43.174459,3.38,True
+476,Implantada,Bidirecional,222.94,-23.013474,-43.313701,14.35,False
+323,Implantada,Bidirecional,3546.04,-23.020483,-43.439831,25.86,False
+324,Implantada,Bidirecional,240.06,-23.032683,-43.483728,30.53,False
+325,Implantada,Bidirecional,87.77,-23.031448,-43.479571,30.08,False
+326,Implantada,Bidirecional,136.7,-23.030745,-43.479895,30.08,False
+327,Implantada,Bidirecional,291.58,-23.010036,-43.441284,25.57,False
+328,Implantada,"Unidirecional, no fluxo dos automóveis",597.52,-23.021771,-43.454134,27.27,False
+329,Implantada,Bidirecional,638.5,-23.01808,-43.450338,26.75,False
+330,Implantada,"Unidirecional, no fluxo dos automóveis",1816.08,-23.025726,-43.467264,28.68,False
+331,Implantada,Bidirecional,658.74,-23.022613,-43.447747,26.7,False
+332,Implantada,Bidirecional,667.51,-23.01412,-43.445877,26.17,False
+333,Implantada,"Unidirecional, no fluxo dos automóveis",200.82,-23.015468,-43.4628,27.84,False
+334,Implantada,"Unidirecional, no fluxo dos automóveis",98.01,-23.019544,-43.454046,27.17,False
+335,Implantada,"Unidirecional, no contra fluxo dos automóveis",110.75,-23.029349,-43.469451,29.04,False
+336,Implantada,"Unidirecional, isolada em relação à via pública",642.99,-22.975632,-43.413313,21.7,False
+337,Implantada,Bidirecional,155.84,-23.032033,-43.471295,29.33,False
+338,Implantada,Bidirecional,635.6,-23.024815,-43.466595,28.58,False
+381,Implantada,"Unidirecional, no fluxo dos automóveis",143.29,-23.002354,-43.338632,15.7,False
+339,Implantada,Bidirecional,6277.63,-23.011236,-43.374038,19.34,False
+340,Implantada,"Unidirecional, isolada em relação à via pública",696.85,-22.982327,-43.410929,21.65,False
+341,Implantada,Bidirecional,5052.74,-22.974335,-43.404164,20.75,False
+342,Implantada,"Unidirecional, no fluxo dos automóveis",330.52,-22.973267,-43.408179,21.12,False
+343,Implantada,"Unidirecional, isolada em relação à via pública",435.89,-22.978375,-43.416168,22.05,False
+344,Implantada,Bidirecional,1273.51,-22.973523,-43.386812,19.01,False
+346,Implantada,Bidirecional,528.18,-23.033332,-43.485931,30.76,False
+347,Implantada,"Unidirecional, no fluxo dos automóveis",1404.77,-23.013409,-43.461563,27.64,False
+348,Implantada,Bidirecional,3759.56,-23.005475,-43.316902,14.05,False
+382,Implantada,"Unidirecional, no fluxo dos automóveis",174.99,-23.002354,-43.338632,15.7,False
+345,Implantada,Bidirecional,10460.11,-22.977668,-43.417283,22.15,False
+362,Implantada,Bidirecional,210.01,-22.973631,-43.365999,16.96,False
+363,Implantada,Bidirecional,247.99,-22.997363,-43.36503,17.82,False
+383,Implantada,Não identificado,168.54,-23.006821,-43.295755,12.49,False
+349,Implantada,Bidirecional,1561.56,-23.010885,-43.365012,18.51,False
+350,Implantada,"Unidirecional, no fluxo dos automóveis",1166.81,-23.024753,-43.475244,29.4,False
+351,Implantada,Bidirecional,1856.01,-23.000389,-43.360627,17.56,False
+352,Implantada,Bidirecional,465.31,-22.972298,-43.360666,16.4,False
+353,Implantada,Bidirecional,851.9,-22.986011,-43.215218,6.36,True
+354,Implantada,Bidirecional,157.44,-22.981896,-43.214873,5.9,True
+355,Implantada,Bidirecional,365.08,-22.975644,-43.217473,5.26,True
+356,Implantada,Bidirecional,112.28,-23.000389,-43.360627,17.56,False
+357,Implantada,Bidirecional,485.4,-22.97144,-43.216053,4.77,True
+358,Implantada,Bidirecional,119.0,-22.955048,-43.35459,15.33,False
+359,Implantada,Bidirecional,475.79,-22.975947,-43.365305,16.97,False
+360,Implantada,Bidirecional,2236.15,-22.995247,-43.365434,17.76,False
+361,Implantada,Bidirecional,229.47,-22.973052,-43.363649,16.72,False
+366,Implantada,Bidirecional,1809.19,-22.954859,-43.354284,15.3,False
+367,Implantada,Bidirecional,492.0,-22.952464,-43.343512,14.17,False
+368,Implantada,Não identificado,698.92,-22.953234,-43.357255,15.57,False
+369,Implantada,Bidirecional,278.62,-22.953162,-43.354786,15.32,False
+370,Implantada,Não identificado,684.92,-22.953293,-43.357355,15.58,False
+371,Implantada,Bidirecional,1873.53,-22.968826,-43.358335,16.06,False
+372,Implantada,Bidirecional,543.28,-22.999396,-43.360571,17.51,False
+373,Implantada,Bidirecional,879.8,-23.014122,-43.313419,14.38,False
+374,Implantada,Bidirecional,170.16,-23.01511,-43.304974,13.81,False
+375,Implantada,Bidirecional,611.97,-23.015007,-43.303493,13.7,False
+376,Implantada,Bidirecional,116.39,-23.013435,-43.297775,13.16,False
+377,Implantada,"Unidirecional, no fluxo dos automóveis",311.72,-23.009618,-43.295417,12.69,False
+378,Implantada,Bidirecional,354.08,-23.010383,-43.296862,12.85,False
+379,Implantada,"Unidirecional, no fluxo dos automóveis",537.42,-23.004996,-43.351898,17.02,False
+380,Implantada,"Unidirecional, no fluxo dos automóveis",657.4,-23.006132,-43.339306,15.98,False
+384,Implantada,"Unidirecional, no fluxo dos automóveis",542.85,-23.004996,-43.351898,17.02,False
+385,Implantada,"Unidirecional, no fluxo dos automóveis",156.44,-23.000812,-43.336952,15.46,False
+386,Implantada,"Unidirecional, no fluxo dos automóveis",286.88,-23.003852,-43.338287,15.75,False
+387,Implantada,Bidirecional,784.17,-23.013217,-43.298005,13.16,False
+388,Implantada,Bidirecional,81.66,-23.013235,-43.298137,13.17,False
+389,Implantada,Bidirecional,90.19,-23.012897,-43.298835,13.19,False
+390,Implantada,Bidirecional,31.53,-23.013202,-43.298303,13.18,False
+391,Implantada,Bidirecional,280.97,-23.001508,-43.27408,10.54,False
+392,Implantada,Bidirecional,267.06,-23.002176,-43.274983,10.66,False
+393,Implantada,Bidirecional,6878.26,-23.011236,-43.374038,19.34,False
+477,Implantada,Bidirecional,519.19,-23.011565,-43.313009,14.16,False
+394,Implantada,Bidirecional,603.54,-22.973502,-43.39923,20.24,False
+395,Implantada,Bidirecional,406.48,-22.9729,-43.398286,20.13,False
+396,Implantada,Bidirecional,852.17,-22.970802,-43.40013,20.26,False
+397,Implantada,Bidirecional,607.51,-23.02127,-43.454243,27.26,False
+398,Implantada,Bidirecional,99.02,-22.942567,-43.181013,3.09,True
+399,Implantada,Bidirecional,463.21,-22.956001,-43.177704,4.26,True
+400,Implantada,Bidirecional,547.65,-22.960966,-43.175735,4.8,True
+401,Implantada,Bidirecional,897.93,-22.959035,-43.199996,3.4,True
+402,Implantada,"Unidirecional, no fluxo dos automóveis",458.68,-22.94366,-43.183662,2.92,True
+403,Implantada,Bidirecional,3329.59,-22.969635,-43.216526,4.59,True
+404,Implantada,Bidirecional,494.16,-22.973988,-43.217819,5.09,True
+405,Implantada,Bidirecional,3890.31,-22.963744,-43.203952,3.85,True
+458,Implantada,Bidirecional,1217.5,-22.920045,-43.39758,19.49,False
+406,Implantada,Bidirecional,944.53,-22.978247,-43.226805,5.8,True
+407,Implantada,"Unidirecional, no fluxo dos automóveis",1364.12,-22.934832,-43.199508,1.03,True
+408,Implantada,"Unidirecional, no fluxo dos automóveis",3059.19,-22.945684,-43.207578,1.83,True
+411,Implantada,"Unidirecional, no fluxo dos automóveis",1438.4,-22.973788,-43.275197,8.52,False
+422,Implantada,Bidirecional,1427.65,-22.95399,-43.291272,9.01,False
+423,Implantada,Bidirecional,311.78,-22.956105,-43.280606,8.06,False
+459,Implantada,Bidirecional,115.33,-22.888699,-43.34466,14.75,False
+460,Implantada,Bidirecional,13.92,-22.888809,-43.344727,14.76,False
+461,Implantada,Não identificado,244.06,-23.017911,-43.47919,29.51,False
+462,Implantada,Não identificado,436.63,-23.013947,-43.463457,27.85,False
+463,Implantada,Bidirecional,748.58,-22.867054,-43.255058,8.46,False
+478,Implantada,Bidirecional,92.78,-23.001354,-43.347275,16.4,False
+409,Implantada,"Unidirecional, no fluxo dos automóveis",6838.14,-22.965625,-43.24007,5.24,True
+410,Implantada,Bidirecional,1410.51,-22.954133,-43.282631,8.18,False
+415,Implantada,"Unidirecional, no fluxo dos automóveis",1425.31,-22.936199,-43.199048,1.16,True
+412,Implantada,"Unidirecional, no fluxo dos automóveis",7930.95,-22.957047,-43.252432,5.54,True
+416,Implantada,"Unidirecional, no fluxo dos automóveis",243.17,-22.962021,-43.273958,7.72,True
+417,Implantada,"Unidirecional, no fluxo dos automóveis",443.96,-22.967114,-43.237074,5.19,True
+418,Implantada,"Unidirecional, no fluxo dos automóveis",407.38,-22.935708,-43.19377,1.58,True
+419,Implantada,Bidirecional,915.58,-22.966631,-43.219399,4.33,True
+420,Implantada,"Unidirecional, no fluxo dos automóveis",1954.92,-22.938015,-43.206395,0.98,True
+413,Implantada,"Unidirecional, no fluxo dos automóveis",9465.72,-22.933348,-43.214468,0.85,True
+414,Implantada,"Unidirecional, no fluxo dos automóveis",600.23,-22.935708,-43.19377,1.58,True
+421,Implantada,Bidirecional,220.08,-22.967632,-43.21757,4.39,True
+464,Implantada,Bidirecional,943.88,-22.825315,-43.311985,15.75,False
+424,Implantada,Bidirecional,1095.46,-22.949065,-43.287902,8.52,False
+425,Implantada,Bidirecional,1645.16,-22.961125,-43.274104,7.69,True
+426,Implantada,Bidirecional,325.79,-22.956139,-43.283551,8.34,False
+427,Implantada,"Unidirecional, no fluxo dos automóveis",346.44,-22.930734,-43.17941,2.88,True
+428,Implantada,"Unidirecional, no fluxo dos automóveis",142.76,-22.931364,-43.179146,2.91,True
+429,Implantada,"Unidirecional, no fluxo dos automóveis",363.35,-22.93085,-43.179651,2.86,True
+430,Implantada,"Unidirecional, no fluxo dos automóveis",321.06,-22.932547,-43.177528,3.09,True
+431,Implantada,"Unidirecional, no fluxo dos automóveis",281.35,-22.940414,-43.191542,2.05,True
+432,Implantada,"Unidirecional, no fluxo dos automóveis",304.91,-22.938462,-43.191731,1.91,True
+433,Implantada,"Unidirecional, no fluxo dos automóveis",928.37,-22.931412,-43.17946,2.88,True
+434,Implantada,"Unidirecional, no fluxo dos automóveis",215.21,-22.938486,-43.191532,1.93,True
+435,Implantada,"Unidirecional, no fluxo dos automóveis",211.97,-22.933965,-43.176174,3.25,True
+436,Implantada,"Unidirecional, no fluxo dos automóveis",707.02,-22.938413,-43.194633,1.67,True
+437,Implantada,Bidirecional,691.33,-22.934654,-43.187489,2.14,True
+450,Implantada,"Unidirecional, no fluxo dos automóveis",1240.91,-22.821936,-43.189469,12.07,False
+479,Implantada,Bidirecional,76.54,-23.001546,-43.34154,15.91,False
+438,Implantada,Bidirecional,2716.47,-22.93257,-43.393877,19.09,False
+439,Implantada,"Unidirecional, no fluxo dos automóveis",236.56,-23.021764,-43.454087,27.26,False
+440,Implantada,"Unidirecional, no fluxo dos automóveis",236.56,-23.021797,-43.454163,27.27,False
+441,Interditada,Bidirecional,1912.65,-22.99775,-43.239326,8.29,False
+442,Implantada,Bidirecional,248.81,-22.892706,-43.674333,47.99,False
+451,Implantada,Bidirecional,673.13,-22.850644,-43.234282,9.16,False
+452,Implantada,"Unidirecional, no fluxo dos automóveis",975.99,-22.925354,-43.267168,6.13,True
+453,Implantada,Bidirecional,696.01,-22.88867,-43.247661,6.1,True
+454,Implantada,Bidirecional,2300.41,-23.033314,-43.491939,31.33,False
+455,Implantada,Bidirecional,400.8,-23.034285,-43.490905,31.28,False
+465,Implantada,Bidirecional,534.66,-22.857887,-43.234134,8.39,False
+466,Implantada,Bidirecional,353.31,-22.894611,-43.186211,4.42,True
+467,Implantada,"Unidirecional, no fluxo dos automóveis",544.59,-23.006018,-43.340918,16.11,False
+468,Implantada,"Unidirecional, no fluxo dos automóveis",221.69,-22.97924,-43.202763,5.58,True
+469,Implantada,"Unidirecional, no fluxo dos automóveis",487.32,-23.005752,-43.347441,16.66,False
+470,Implantada,"Unidirecional, no fluxo dos automóveis",143.75,-22.986498,-43.207313,6.37,True
+471,Implantada,Bidirecional,1210.27,-22.90378,-43.190553,3.32,True
+472,Implantada,Bidirecional,88.28,-23.014027,-43.314102,14.42,False
+443,Implantada,Bidirecional,12188.06,-22.993328,-43.597655,40.58,False
+456,Implantada,Bidirecional,1895.22,-22.988598,-43.227542,6.91,True
+457,Implantada,Bidirecional,274.85,-22.977278,-43.218017,5.45,True
+473,Implantada,"Unidirecional, no fluxo dos automóveis",95.76,-23.008853,-43.313182,13.98,False
+474,Implantada,Bidirecional,182.55,-23.008853,-43.313182,13.98,False
+444,Implantada,Bidirecional,12234.63,-22.964737,-43.647073,45.18,False
+445,Implantada,"Unidirecional, no fluxo dos automóveis",754.59,-22.922142,-43.264636,5.91,True
+446,Implantada,"Unidirecional, no fluxo dos automóveis",751.52,-22.918219,-43.266541,6.17,True
+447,Implantada,"Unidirecional, no fluxo dos automóveis",623.84,-22.923693,-43.267226,6.15,True
+448,Implantada,"Unidirecional, no fluxo dos automóveis",622.83,-22.923598,-43.26726,6.15,True
+449,Implantada,"Unidirecional, no fluxo dos automóveis",2164.53,-22.805896,-43.209803,13.72,False
+481,Implantada,Bidirecional,2455.9,-23.000652,-43.340804,15.79,False
+482,Implantada,Bidirecional,391.76,-22.899937,-43.179855,4.32,True
+483,Implantada,Bidirecional,394.58,-22.906399,-43.177209,4.01,True
+484,Implantada,Bidirecional,120.93,-22.906105,-43.173431,4.33,True
+485,Implantada,Bidirecional,133.07,-22.905165,-43.17402,4.35,True
+486,Implantada,Bidirecional,130.39,-22.904464,-43.172972,4.48,True
+487,Implantada,"Unidirecional, no fluxo dos automóveis",221.63,-22.981186,-43.202656,5.8,True
+488,Implantada,"Unidirecional, no fluxo dos automóveis",616.52,-22.981058,-43.204813,5.77,True
+489,Implantada,Bidirecional,615.03,-22.897611,-43.18738,4.08,True
+490,Implantada,Bidirecional,93.36,-23.001495,-43.340813,15.84,False
+491,Implantada,"Unidirecional, no fluxo dos automóveis",22.69,-22.920335,-43.250614,4.53,True
+492,Implantada,Bidirecional,672.95,-22.920908,-43.253803,4.83,True
+493,Implantada,"Uniderecional, no sentido do fluxo do veículo",591.62,-22.921314,-43.258769,5.32,True
+494,Implantada,Bidirecional,107.23,-22.897714,-43.197356,3.66,True
+495,Implantada,Bidirecional,145.4,-22.897684,-43.197454,3.66,True

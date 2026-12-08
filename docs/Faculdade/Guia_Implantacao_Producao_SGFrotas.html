@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Guia de Implantação Local — SGFrotas</title>
+  <style>
+    body { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; color: #0f172a; line-height: 1.6; max-width: 900px; margin: 40px auto; padding: 0 24px; background: #fff; }
+    h1, h2 { color: #0b1120; border-bottom: 1px solid #e2e8f0; padding-bottom: 6px; margin-top: 28px; }
+    .meta { background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 10px; padding: 14px 18px; font-size: 14px; }
+    pre { background: #0f172a; color: #e2e8f0; padding: 14px 16px; border-radius: 8px; overflow-x: auto; font-size: 13px; }
+    code { font-family: "JetBrains Mono", Consolas, monospace; font-size: 90%; }
+    .note { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 10px 14px; border-radius: 6px; margin: 14px 0; }
+    @media print { body { margin: 16px; } pre { white-space: pre-wrap; } }
+  </style>
+</head>
+<body>
+  <h1>Guia de Implantação Local Documentada — SGFrotas (Docker Produção + Supabase)</h1>
+  <div class="meta">
+    <strong>Disciplina:</strong> SM262208 - 134498 - Projeto de Extensão de Computação Avançada<br/>
+    <strong>Projeto:</strong> SGFrotas — Sistema Integrado de Gestão de Frotas e Operações de Campo<br/>
+    <strong>Alunos:</strong> Marcio da Silva Eduardo (2013101545) • Antônio Costa Gomes da Silva (2024201078)<br/>
+    <strong>Repositório:</strong> <a href="https://github.com/marcio-eduardo/SGFrotas-Faculdade">https://github.com/marcio-eduardo/SGFrotas-Faculdade</a>
+  </div>
+
+  <h2>1. Arquitetura de Produção Local</h2>
+  <ul>
+    <li><strong>frontend (<code>sgfrotas_facul_prod_frontend</code>):</strong> Nginx 1.27 Alpine na porta <code>8082</code> servindo o build estático Vite (<code>dist/</code>) e fazendo proxy reverso de <code>/api/</code>, <code>/health</code>, <code>/docs</code> e <code>/openapi.json</code> para o backend.</li>
+    <li><strong>backend (<code>sgfrotas_facul_prod_backend</code>):</strong> FastAPI + Uvicorn em modo produção (<code>UVICORN_RELOAD=false</code>, 2 workers), conectado ao Supabase PostgreSQL com SSL obrigatório.</li>
+    <li><strong>flyway (<code>flyway/flyway:10-alpine</code>, perfil <code>tools</code>):</strong> Aplica migrações idempotentes <code>V1</code> a <code>V5</code> no schema <code>public</code>.</li>
+  </ul>
+
+  <h2>2. Pré-requisitos e Clonagem</h2>
+  <pre>git clone https://github.com/marcio-eduardo/SGFrotas-Faculdade.git
+cd SGFrotas-Faculdade</pre>
+
+  <h2>3. Configuração do Arquivo <code>.env</code></h2>
+  <pre>Copy-Item .env.example .env</pre>
+  <p>Preencha as variáveis do <strong>Supabase Session Pooler</strong> (ou Direct Connection se a rede possuir IPv6):</p>
+  <pre>POSTGRES_HOST=aws-0-&lt;regiao&gt;.pooler.supabase.com
+POSTGRES_PORT=5432
+POSTGRES_DB=postgres
+POSTGRES_USER=postgres.&lt;SEU_PROJECT_REF&gt;
+POSTGRES_PASSWORD=&lt;SUA_SENHA_DO_BANCO&gt;
+POSTGRES_SCHEMA=public
+POSTGRES_SSLMODE=require</pre>
+  <div class="note">Em planos gratuitos do Supabase, projetos sem uso por mais de 7 dias entram em pausa automática. Antes de subir os containers, clique em <strong>Restore / Resume project</strong> no painel do Supabase se necessário.</div>
+
+  <h2>4. Migrações e Subida em Produção</h2>
+  <pre># 1. Aplicar tabelas, views e carga sintética inicial (V1..V5) no Supabase
+docker compose -f docker-compose.prod.yml --profile tools run --rm flyway
+
+# 2. Compilar build Vite + iniciar Nginx e FastAPI na porta 8082
+docker compose -f docker-compose.prod.yml up --build -d</pre>
+
+  <h2>5. URLs e Verificação Pós-Implantação</h2>
+  <ul>
+    <li><strong>Sistema Web:</strong> <code>http://localhost:8082</code></li>
+    <li><strong>Swagger API:</strong> <code>http://localhost:8082/docs</code></li>
+    <li><strong>Healthcheck:</strong> <code>http://localhost:8082/health</code></li>
+  </ul>
+  <pre>docker compose -f docker-compose.prod.yml ps
+Invoke-RestMethod http://localhost:8082/health
+Invoke-RestMethod http://localhost:8082/api/v1/valecard/status-conexao</pre>
+
+  <h2>6. Parada e Rollback</h2>
+  <pre>docker compose -f docker-compose.prod.yml down
+git checkout v1.0.0-mvp
+docker compose -f docker-compose.prod.yml up --build -d</pre>
+</body>
+</html>
