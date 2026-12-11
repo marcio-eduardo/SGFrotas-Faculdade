@@ -24,6 +24,7 @@ import {
   Sun,
   Moon,
   X,
+  Radio,
 } from 'lucide-react';
 
 const SidebarBody = ({ activeTab, onSelectTab, onExportReport, onItemTriggered }) => {
@@ -48,6 +49,7 @@ const SidebarBody = ({ activeTab, onSelectTab, onExportReport, onItemTriggered }
   // Organização oficial da Sidebar conforme referência aprovada
   const managerNavItems = [
     { type: 'item', id: 'dashboard', label: 'Dashboard', icon: LayoutDashboard },
+    { type: 'item', id: 'telemetria_iot', label: 'Telemetria IoT', icon: Radio },
     { type: 'divider', id: 'div-top' },
     {
       type: 'accordion',

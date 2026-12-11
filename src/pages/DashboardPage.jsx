@@ -16,6 +16,9 @@ import {
   ArrowRight,
   AlertTriangle,
   RefreshCw,
+  Radio,
+  Server,
+  Cpu,
 } from 'lucide-react';
 
 const UF_TO_REGIAO = {
@@ -34,10 +37,12 @@ export const DashboardPage = ({
   onLoadingChange,
   searchTerm,
   onNavigateVeiculos,
+  onNavigateIot,
 }) => {
   const [veiculosData, setVeiculosData] = useState([]);
   const [analyticsData, setAnalyticsData] = useState(null);
   const [kpisApi, setKpisApi] = useState(null);
+  const [iotStatus, setIotStatus] = useState(null);
   const [detailModal, setDetailModal] = useState(null);
   const [apiError, setApiError] = useState(null);
 
@@ -46,11 +51,13 @@ export const DashboardPage = ({
     onLoadingChange?.(true);
     setApiError(null);
     try {
-      const [kpisRes, veicRes, analyticsRes] = await Promise.all([
+      const [kpisRes, veicRes, analyticsRes, iotRes] = await Promise.all([
         api.getKPIs(),
         api.getVeiculos({ pageSize: 300 }),
         api.getDashboardAnalytics(),
+        api.getIotStatus().catch(() => null),
       ]);
+      setIotStatus(iotRes);
 
       if (veicRes && Array.isArray(veicRes.items)) {
         const mapped = veicRes.items.map(v => {
@@ -298,6 +305,61 @@ export const DashboardPage = ({
         <div className="lg:col-span-1">
           <RevisoesAlertsCard veiculosRevisao={veiculosRevisaoAlertas} />
         </div>
+      </div>
+
+      {/* Card Resumo IoT Live Status */}
+      <div className="fleet-card-surface rounded-2xl p-4 sm:p-5 flex flex-col md:flex-row md:items-center justify-between gap-4">
+        <div className="flex items-start sm:items-center gap-3">
+          <div className="p-2.5 rounded-xl fleet-surface-muted text-light-orange dark:text-fleet-copperGlow shrink-0">
+            <Radio className="w-5 h-5" />
+          </div>
+          <div className="space-y-1">
+            <div className="flex flex-wrap items-center gap-2">
+              <h2 className="text-sm font-extrabold text-slate-900 dark:text-white">
+                Telemetria IoT ao Vivo (ESP32 + MQTT)
+              </h2>
+              <span
+                className={`inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[10px] font-bold border ${
+                  iotStatus?.mqtt_connected
+                    ? 'bg-emerald-500/10 text-emerald-700 dark:text-emerald-400 border-emerald-500/25'
+                    : 'fleet-surface-muted text-slate-600 dark:text-slate-300'
+                }`}
+              >
+                <span
+                  className={`w-1.5 h-1.5 rounded-full ${
+                    iotStatus?.mqtt_connected ? 'bg-emerald-500 animate-pulse' : 'bg-slate-400'
+                  }`}
+                />
+                {iotStatus?.mqtt_connected ? 'Broker MQTT Online' : 'MQTT Standby / Aguardando'}
+              </span>
+            </div>
+            <div className="flex flex-wrap items-center gap-x-4 gap-y-1 text-[11px] text-slate-500 dark:text-slate-400">
+              <span className="inline-flex items-center gap-1">
+                <Cpu className="w-3.5 h-3.5" />
+                Dispositivos: <strong className="font-mono text-slate-700 dark:text-slate-200">{iotStatus?.dispositivos_online ?? 0}/{iotStatus?.total_dispositivos ?? 0}</strong> online
+              </span>
+              <span className="inline-flex items-center gap-1">
+                <AlertTriangle className="w-3.5 h-3.5 text-amber-500" />
+                Alertas ativos: <strong className="font-mono text-slate-700 dark:text-slate-200">{iotStatus?.alertas_ativos ?? 0}</strong>
+              </span>
+              <span className="inline-flex items-center gap-1">
+                <Server className="w-3.5 h-3.5" />
+                Modo: <strong className="font-mono text-slate-700 dark:text-slate-200">{iotStatus?.storage_mode || '—'}</strong>
+              </span>
+            </div>
+          </div>
+        </div>
+
+        {onNavigateIot && (
+          <button
+            type="button"
+            onClick={onNavigateIot}
+            className="inline-flex items-center justify-center gap-1.5 px-4 py-2 rounded-xl text-xs font-bold bg-light-orange hover:bg-light-orangeHover dark:bg-fleet-copper dark:hover:bg-fleet-copperGlow text-white transition-colors shrink-0 self-start md:self-auto"
+          >
+            <span>Abrir Telemetria IoT</span>
+            <ArrowRight className="w-3.5 h-3.5" />
+          </button>
+        )}
       </div>
 
       {/* Modal Contextual de Detalhamento dos Cards */}
