@@ -1,5 +1,5 @@
 from fastapi import APIRouter
-from backend.app.api.v1.endpoints import veiculos, cautela, manutencoes, multas, tecnicos, valecard, auth
+from backend.app.api.v1.endpoints import veiculos, cautela, manutencoes, multas, tecnicos, valecard, auth, iot
 
 api_router = APIRouter()
 
@@ -10,4 +10,5 @@ api_router.include_router(manutencoes.router, prefix="/manutencoes", tags=["Manu
 api_router.include_router(multas.router, prefix="/multas", tags=["Multas & Prevenção de Multa NIC"])
 api_router.include_router(tecnicos.router, prefix="/tecnicos", tags=["Colaboradores & Aptidão de Condutores"])
 api_router.include_router(valecard.router, prefix="/valecard", tags=["Gestão de Combustível - Integração ValeCard & Anti-Fraude"])
+api_router.include_router(iot.router, prefix="/iot", tags=["IoT & Telemetria MQTT (ESP32)"])
 

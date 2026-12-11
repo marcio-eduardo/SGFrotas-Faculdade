@@ -72,5 +72,12 @@ class Settings(BaseSettings):
     VALECARD_CONTRATO_CLIENTE: str = os.getenv("VALECARD_CONTRATO_CLIENTE", "")
     VALECARD_TIMEOUT_SECONDS: int = int(os.getenv("VALECARD_TIMEOUT_SECONDS", "30"))
 
+    # --- Configurações IoT & Mensageria MQTT ---
+    MQTT_ENABLED: bool = os.getenv("MQTT_ENABLED", "true").lower() in ("1", "true", "yes")
+    MQTT_BROKER_HOST: str = os.getenv("MQTT_BROKER_HOST", "broker.hivemq.com")
+    MQTT_BROKER_PORT: int = int(os.getenv("MQTT_BROKER_PORT", "1883"))
+    MQTT_TOPIC_PREFIX: str = os.getenv("MQTT_TOPIC_PREFIX", "sgfrotas/iot/velocetech")
+    MQTT_CLIENT_ID: str = os.getenv("MQTT_CLIENT_ID", "sgfrotas-backend-listener")
+
 
 settings = Settings()

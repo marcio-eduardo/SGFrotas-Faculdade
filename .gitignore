@@ -118,3 +118,11 @@ desktop.ini
 !.vscode/tasks.json
 !.vscode/launch.json
 !.vscode/extensions.json
+
+# --- Documentação IoT versionável neste repositório ---
+!README.md
+!README_IOT.md
+!docs/iot/
+!docs/iot/*.md
+!docs/iot/**/*.md
+!firmware/README.md

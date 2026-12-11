@@ -1,3 +1,5 @@
+from contextlib import asynccontextmanager
+
 from fastapi import FastAPI, Request
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import JSONResponse
@@ -5,10 +7,22 @@ from sqlalchemy.exc import SQLAlchemyError
 from backend.app.core.config import settings
 from backend.app.core.database import sanitize_db_error
 from backend.app.api.v1.api import api_router
+from backend.app.services.iot_mqtt_service import iot_service
+
+
+@asynccontextmanager
+async def lifespan(app: FastAPI):
+    iot_service.start()
+    try:
+        yield
+    finally:
+        iot_service.stop()
+
 
 app = FastAPI(
     title=settings.PROJECT_NAME,
     version=settings.VERSION,
+    lifespan=lifespan,
     description="""
     ## 🚀 SGFrotas API - Sistema Integrado de Gestão de Frotas & Operações de Campo
     
