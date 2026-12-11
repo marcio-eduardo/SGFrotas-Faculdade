@@ -1,12 +1,28 @@
+from contextlib import asynccontextmanager
+
 from fastapi import FastAPI, Request
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import JSONResponse
+from sqlalchemy.exc import SQLAlchemyError
 from backend.app.core.config import settings
+from backend.app.core.database import sanitize_db_error
 from backend.app.api.v1.api import api_router
+from backend.app.services.iot_mqtt_service import iot_service
+
+
+@asynccontextmanager
+async def lifespan(app: FastAPI):
+    iot_service.start()
+    try:
+        yield
+    finally:
+        iot_service.stop()
+
 
 app = FastAPI(
     title=settings.PROJECT_NAME,
     version=settings.VERSION,
+    lifespan=lifespan,
     description="""
     ## 🚀 SGFrotas API - Sistema Integrado de Gestão de Frotas & Operações de Campo
     
@@ -34,20 +50,34 @@ app.add_middleware(
     expose_headers=["X-Data-Source"],
 )
 
+def _cors_headers_from_request(request: Request) -> dict:
+    origin = request.headers.get("origin")
+    if not origin:
+        return {}
+    return {
+        "Access-Control-Allow-Origin": origin,
+        "Access-Control-Allow-Credentials": "true",
+        "Access-Control-Allow-Methods": "*",
+        "Access-Control-Allow-Headers": "*",
+    }
+
+
+@app.exception_handler(SQLAlchemyError)
+async def sqlalchemy_exception_handler(request: Request, exc: SQLAlchemyError):
+    return JSONResponse(
+        status_code=503,
+        content={"detail": f"Banco PostgreSQL (Supabase) indisponível: {sanitize_db_error(exc)}"},
+        headers=_cors_headers_from_request(request),
+    )
+
+
 # Handler Global para garantir headers CORS mesmo em caso de erro 500 não tratado
 @app.exception_handler(Exception)
 async def global_exception_handler(request: Request, exc: Exception):
-    origin = request.headers.get("origin")
-    headers = {}
-    if origin:
-        headers["Access-Control-Allow-Origin"] = origin
-        headers["Access-Control-Allow-Credentials"] = "true"
-        headers["Access-Control-Allow-Methods"] = "*"
-        headers["Access-Control-Allow-Headers"] = "*"
     return JSONResponse(
         status_code=500,
-        content={"detail": "Erro interno no servidor SGFrotas.", "error": str(exc)},
-        headers=headers
+        content={"detail": "Erro interno no servidor SGFrotas.", "error": sanitize_db_error(exc)},
+        headers=_cors_headers_from_request(request),
     )
 
 # Registra as rotas da versão 1
