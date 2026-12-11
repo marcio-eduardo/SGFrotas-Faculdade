@@ -3,7 +3,7 @@
 > **Instituição:** Centro Universitário Unicarioca • **Curso:** Ciência da Computação  
 > **Disciplina:** Projeto de Extensão em Ciência de Dados (`2026.2`)  
 > **Professor(a) Orientador(a):** Ana Carolina Carius  
-> **Aluno Responsável (Execução Individual):** Marcio da Silva Eduardo (`2013101545` — `marcioeduardo.ti@gmail.com`)  
+> **Aluno Responsável (Execução Individual):** Marcio da Silva Eduardo (`2017101545` — `marcioeduardo.ti@gmail.com`)  
 
 ---
 
@@ -20,7 +20,7 @@ Seguindo a Cláusula 25 do Plano de Ação oficial, executou-se auditoria formal
 # 🧪 Relatório de Auditoria e Qualidade dos Dados (Antes vs. Depois — Cláusula 25)
 
 > **Script Gerador:** `docs/CienciaDados/03_dados_tratados/limpar_e_estruturar.py` (`seed = 42`)  
-> **Aluno Responsável:** Marcio da Silva Eduardo (`2013101545`)  
+> **Aluno Responsável:** Marcio da Silva Eduardo (`2017101545`)  
 
 ## 1. Comparativo Quantitativo (Antes vs. Depois)
 

@@ -1,7 +1,7 @@
 """
 Etapa 3 — Limpeza, Auditoria de Qualidade (Data Quality) e Carga SQLite (Fase C)
 Projeto de Extensão em Ciência de Dados (Unicarioca 2026.2)
-Aluno Responsável: Marcio da Silva Eduardo (2013101545)
+Aluno Responsável: Marcio da Silva Eduardo (2017101545)
 
 Este pipeline executa com reprodutibilidade (seed=42):
 1. Leitura e auditoria inicial (Data Profiling ANTES) das 4 fontes públicas brutas.
@@ -554,7 +554,7 @@ def write_quality_and_dictionary(
         "# 🧪 Relatório de Auditoria e Qualidade dos Dados (Antes vs. Depois — Cláusula 25)",
         "",
         "> **Script Gerador:** `docs/CienciaDados/03_dados_tratados/limpar_e_estruturar.py` (`seed = 42`)  ",
-        "> **Aluno Responsável:** Marcio da Silva Eduardo (`2013101545`)  ",
+        "> **Aluno Responsável:** Marcio da Silva Eduardo (`2017101545`)  ",
         "",
         "## 1. Comparativo Quantitativo (Antes vs. Depois)",
         "",

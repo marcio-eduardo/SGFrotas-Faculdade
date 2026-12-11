@@ -3,7 +3,7 @@
 > **Instituição:** Centro Universitário Unicarioca • **Curso:** Ciência da Computação  
 > **Disciplina:** Projeto de Extensão em Ciência de Dados (`2026.2`) • **Modalidade:** Presencial / Híbrida  
 > **Professor(a) Orientador(a):** Ana Carolina Carius  
-> **Aluno Responsável (Execução Individual):** **Marcio da Silva Eduardo** | Matrícula: `2013101545` | `marcioeduardo.ti@gmail.com`  
+> **Aluno Responsável (Execução Individual):** **Marcio da Silva Eduardo** | Matrícula: `2017101545` | `marcioeduardo.ti@gmail.com`  
 
 ---
 
@@ -19,15 +19,15 @@ Este documento preenche integralmente o **Modelo Oficial de Plano de Ação do P
 |---|---|
 | **Nome do grupo / projeto** | **Mobilidade Segura & Eficiência Viária — Núcleo Individual SGFrotas-Dados (Rio Comprido / ZN-RJ)** |
 | **Tema escolhido** | **Tema Próprio** *(com aderência transversal ao Tema 4 — Mapeamento da Mobilidade Urbana)*: *Ciência de Dados Aplicada à Segurança Viária, Padrões de Ocorrências de Trânsito e Eficiência Energética no Entorno da Unicarioca (Rio Comprido / Zona Norte RJ) e Corredores Metropolitanos* |
-| **Integrantes** | **Marcio da Silva Eduardo** — `2013101545` — `marcioeduardo.ti@gmail.com` *(Execução Individual)* |
+| **Integrantes** | **Marcio da Silva Eduardo** — `2017101545` — `marcioeduardo.ti@gmail.com` *(Execução Individual)* |
 | **Líder / Responsável** | **Marcio da Silva Eduardo** (`marcioeduardo.ti@gmail.com`) |
 | **Data de entrega** | `08/12/2026` *(Referência oficial do semestre `2026.2`)* |
 
-> **Nota Formal de Execução Individual à Profª Ana Carolina Carius:** Conforme alinhado no planejamento da disciplina, todo o ciclo técnico e extensionista deste projeto está sendo conduzido **individualmente** pelo estudante **Marcio da Silva Eduardo (`2013101545`)**, assumindo integralmente as frentes abaixo com escopo dimensionado para entrega completa, reprodutível e de alta qualidade no semestre `2026.2`.
+> **Nota Formal de Execução Individual à Profª Ana Carolina Carius:** Conforme alinhado no planejamento da disciplina, todo o ciclo técnico e extensionista deste projeto está sendo conduzido **individualmente** pelo estudante **Marcio da Silva Eduardo (`2017101545`)**, assumindo integralmente as frentes abaixo com escopo dimensionado para entrega completa, reprodutível e de alta qualidade no semestre `2026.2`.
 
 | Nome do Aluno | Papel Principal | Etapas de Maior Envolvimento | Nível Técnico |
 |---|---|---|---|
-| **Marcio da Silva Eduardo** (`2013101545`) | Responsável Único (Engenharia de Dados, Análise Estatística/EDA, Visualização e Comunicação Social) | Todas as etapas: Planejamento (`S1–S3`), Coleta (`S3–S6`), Tratamento SQL/Pandas (`S6–S8`), EDA/Mapas (`S8–S11`) e Produto Final/Apresentação (`S11–S15`) | Avançado em Desenvolvimento/Dados (`Python`, `SQL`, `Git`) |
+| **Marcio da Silva Eduardo** (`2017101545`) | Responsável Único (Engenharia de Dados, Análise Estatística/EDA, Visualização e Comunicação Social) | Todas as etapas: Planejamento (`S1–S3`), Coleta (`S3–S6`), Tratamento SQL/Pandas (`S6–S8`), EDA/Mapas (`S8–S11`) e Produto Final/Apresentação (`S11–S15`) | Avançado em Desenvolvimento/Dados (`Python`, `SQL`, `Git`) |
 
 ---
 
@@ -202,12 +202,12 @@ Stack 100% gratuito e acessível: `Python 3.13`, `pandas`, `NumPy`, `Matplotlib`
 
 ## 11. Organização da Equipe, Repositório e Registro de Decisões
 
-* **11.1 Rotina de Acompanhamento:** Como o projeto é conduzido individualmente por **Marcio da Silva Eduardo (`2013101545`)**, os marcos seguem checklists semanais de verificação entre as etapas, confrontando cada entrega com os critérios de qualidade da Seção 9.2.
+* **11.1 Rotina de Acompanhamento:** Como o projeto é conduzido individualmente por **Marcio da Silva Eduardo (`2017101545`)**, os marcos seguem checklists semanais de verificação entre as etapas, confrontando cada entrega com os critérios de qualidade da Seção 9.2.
 * **11.2 Relacionamento com a Professora Orientadora:** Dúvidas metodológicas e validações de entrega são registradas e encaminhadas via **AVA da disciplina (Fórum/Chat)** e nos encontros presenciais/síncronos com a **Profª Ana Carolina Carius**.
 * **11.3 Repositório e Versionamento:** Todos os artefatos da disciplina ficam centralizados em `docs/CienciaDados/` no repositório Git/GitHub do projeto (`SGFrotas-Faculdade`), acompanhados de `README.md` e `requirements.txt` (atendendo à Cláusula 24).
 * **11.4 Registro de Decisões (Log):**
   * **Decisão 01 (08/12/2026):** Opção por Tema Próprio conectando conceitos do domínio SGFrotas exclusivamente a dados públicos reais (PRF, ANP, IBGE, Data.Rio/OSM), descartando uso de dados sintéticos do MVP de Engenharia de Software.
-  * **Decisão 02 (08/12/2026):** Execução individual formalizada por Marcio da Silva Eduardo (`2013101545`) com escopo ajustado e foco territorial no entorno da Unicarioca (Rio Comprido / Zona Norte RJ) + RM/RJ.
+  * **Decisão 02 (08/12/2026):** Execução individual formalizada por Marcio da Silva Eduardo (`2017101545`) com escopo ajustado e foco territorial no entorno da Unicarioca (Rio Comprido / Zona Norte RJ) + RM/RJ.
   * **Decisão 03 (08/12/2026):** Adequação integral às Cláusulas 12–32 do `Plano de Ação Ciência de Dados.pdf` (incluindo `requirements.txt`, `README.md`, auditoria espacial/Data Quality, gráficos *colorblind-safe*, Infográfico comunitário e Autoavaliação).
 
 ---

@@ -1,7 +1,7 @@
 """
 Construtor e Executor do Notebook EDA (Etapa 4 — Fase D)
 Projeto de Extensão em Ciência de Dados (Unicarioca 2026.2)
-Aluno: Marcio da Silva Eduardo (2013101545)
+Aluno: Marcio da Silva Eduardo (2017101545)
 
 Gera analise_exploratoria_rj.ipynb utilizando nbformat e o executa integralmente via jupyter nbconvert
 para garantir saídas reais auditáveis, paletas acessíveis (Okabe-Ito, Cláusula 27) e análise crítica (Cláusula 26).
@@ -35,7 +35,7 @@ def build_notebook() -> nbf.NotebookNode:
 
 > **Disciplina:** Projeto de Extensão em Ciência de Dados (`2026.2`) — Centro Universitário Unicarioca  
 > **Professor(a) Orientador(a):** Ana Carolina Carius  
-> **Aluno Responsável:** Marcio da Silva Eduardo (`2013101545`)  
+> **Aluno Responsável:** Marcio da Silva Eduardo (`2017101545`)  
 > **Reprodutibilidade:** `seed = 42` • Paleta acessível a daltonismo (*Okabe-Ito*, Cláusula 27) • Interpretação crítica em cada figura (Cláusula 26)."""
         )
     )

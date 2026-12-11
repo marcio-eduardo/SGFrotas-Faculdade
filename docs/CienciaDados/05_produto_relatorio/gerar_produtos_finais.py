@@ -1,7 +1,7 @@
 """
 Gerador dos Entregáveis Finais da Etapa 5 (Fase E)
 Projeto de Extensão em Ciência de Dados (Unicarioca 2026.2)
-Aluno Responsável: Marcio da Silva Eduardo (2013101545)
+Aluno Responsável: Marcio da Silva Eduardo (2017101545)
 
 Lê exclusivamente os indicadores reais calculados em:
   docs/CienciaDados/04_notebooks_eda/indicadores_resumo.json
@@ -104,7 +104,7 @@ def build_dashboard() -> None:
       <h1>Painel Analítico — Segurança Viária, Mobilidade &amp; Combustíveis (Entorno Unicarioca / RJ)</h1>
       <div class="sub">Dados Públicos Reais: PRF ({prf['periodo_inicio']} a {prf['periodo_fim']}) • ANP ({anp['periodo_inicio']} a {anp['periodo_fim']}) • IBGE Censo 2022 • Data.Rio</div>
     </div>
-    <div class="sub"><strong>Marcio da Silva Eduardo</strong> (2013101545) • Unicarioca 2026.2</div>
+    <div class="sub"><strong>Marcio da Silva Eduardo</strong> (2017101545) • Unicarioca 2026.2</div>
   </header>
 
   <nav class="tabs" role="tablist">
@@ -321,7 +321,7 @@ def build_infographic() -> None:
     </div>
 
     <div class="foot">
-      <span><strong>Autor:</strong> Marcio da Silva Eduardo (Matrícula: 2013101545) • <strong>Orientação:</strong> Profª Ana Carolina Carius</span>
+      <span><strong>Autor:</strong> Marcio da Silva Eduardo (Matrícula: 2017101545) • <strong>Orientação:</strong> Profª Ana Carolina Carius</span>
       <span>Fontes: PRF, ANP, IBGE Censo 2022 e Data.Rio</span>
     </div>
   </div>
@@ -342,7 +342,7 @@ def build_final_report() -> None:
 > **Instituição:** Centro Universitário Unicarioca • **Curso:** Ciência da Computação  
 > **Disciplina:** Projeto de Extensão em Ciência de Dados (`2026.2`)  
 > **Professor(a) Orientador(a):** Ana Carolina Carius  
-> **Aluno Responsável (Execução Individual):** Marcio da Silva Eduardo (`2013101545` — `marcioeduardo.ti@gmail.com`)  
+> **Aluno Responsável (Execução Individual):** Marcio da Silva Eduardo (`2017101545` — `marcioeduardo.ti@gmail.com`)  
 
 ---
 
@@ -432,7 +432,7 @@ Do ponto de vista socioemocional e extensionista, o contato analítico com o ter
     <strong>Instituição:</strong> Centro Universitário Unicarioca • <strong>Curso:</strong> Ciência da Computação<br/>
     <strong>Disciplina:</strong> Projeto de Extensão em Ciência de Dados (<code>2026.2</code>)<br/>
     <strong>Professor(a) Orientador(a):</strong> Ana Carolina Carius<br/>
-    <strong>Aluno Responsável (Execução Individual):</strong> <strong>Marcio da Silva Eduardo</strong> | Matrícula: <code>2013101545</code> | <code>marcioeduardo.ti@gmail.com</code>
+    <strong>Aluno Responsável (Execução Individual):</strong> <strong>Marcio da Silva Eduardo</strong> | Matrícula: <code>2017101545</code> | <code>marcioeduardo.ti@gmail.com</code>
   </div>
 
   <h2>1. Resumo Executivo</h2>
@@ -475,7 +475,7 @@ def build_presentation() -> None:
     ter = DATA["territorio"]
     slides = [
         ("Slide 1 — Capa", "Segurança Viária, Mobilidade &amp; Eficiência Energética no Entorno da Unicarioca (Rio Comprido / ZN-RJ)",
-         f"<p><strong>Disciplina:</strong> Projeto de Extensão em Ciência de Dados (2026.2) — Unicarioca</p><p><strong>Professor(a) Orientador(a):</strong> Ana Carolina Carius</p><p><strong>Aluno (Execução Individual):</strong> Marcio da Silva Eduardo (2013101545)</p><p><strong>Tema Próprio:</strong> Integração do domínio SGFrotas a 100% de Dados Públicos Reais.</p>", None),
+         f"<p><strong>Disciplina:</strong> Projeto de Extensão em Ciência de Dados (2026.2) — Unicarioca</p><p><strong>Professor(a) Orientador(a):</strong> Ana Carolina Carius</p><p><strong>Aluno (Execução Individual):</strong> Marcio da Silva Eduardo (2017101545)</p><p><strong>Tema Próprio:</strong> Integração do domínio SGFrotas a 100% de Dados Públicos Reais.</p>", None),
         ("Slide 2 — Problema &amp; Pergunta Central", "Por que investigar esse recorte no entorno do Rio Comprido?",
          "<ul><li>Estudantes, moradores e motoristas da Zona Norte enfrentam gargalos na Av. Brasil (BR-101), Via Dutra (BR-116) e variação semanal nos combustíveis.</li><li>Dados oficiais existem, mas fragmentados em portais distintos e jargão técnico.</li><li><strong>Pergunta Central:</strong> Quais padrões temporais, espaciais e econômicos emergem desses dados para apoiar prevenção de riscos e economia comunitária?</li></ul>", None),
         ("Slide 3 — Fontes Reais &amp; Qualidade (Cláusula 25)", "Pipeline Reprodutível, Auditado e 100% Conforme à LGPD",
@@ -504,7 +504,7 @@ def build_presentation() -> None:
             <div>{body}</div>
             {img_tag}
           </div>
-          <div class="sfoot">Slide {i+1} de {len(slides)} • Marcio da Silva Eduardo (2013101545) • Unicarioca 2026.2</div>
+          <div class="sfoot">Slide {i+1} de {len(slides)} • Marcio da Silva Eduardo (2017101545) • Unicarioca 2026.2</div>
         </section>"""
 
     html = f"""<!DOCTYPE html>

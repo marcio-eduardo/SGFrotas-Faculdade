@@ -3,7 +3,7 @@
 > **Instituição:** Centro Universitário Unicarioca • **Curso:** Ciência da Computação  
 > **Disciplina:** Projeto de Extensão em Ciência de Dados (`2026.2`) • **Modalidade:** Presencial / Híbrida  
 > **Professor(a) Orientador(a):** Ana Carolina Carius  
-> **Aluno Responsável (Execução Individual):** **Marcio da Silva Eduardo** | Matrícula: `2013101545`  
+> **Aluno Responsável (Execução Individual):** **Marcio da Silva Eduardo** | Matrícula: `2017101545`  
 
 ---
 
@@ -87,17 +87,17 @@ Todas as fontes serão **100% públicas, oficiais e gratuitas**, com verificaç�
 ### Decisão 7 — Execução Individual, Divisão de Frentes e Ciência à Professora Orientadora
 
 > [!IMPORTANT]
-> **Registro Formal à Profª Ana Carolina Carius:** Embora a Seção 2 e a Seção 8 do Briefing prevejam a formação de grupos de 3 a 5 alunos (atribuindo 10% da nota ao critério *"Trabalho em equipe"* na Seção 12), este projeto será conduzido **integralmente de forma individual** pelo aluno **Marcio da Silva Eduardo (Matrícula: `2013101545`)**. Solicita-se respeitosamente a ciência e validação da professora orientadora quanto a essa configuração e à adaptação do critério equivalente de organização, autonomia e cumprimento integral das entregas individuais.
+> **Registro Formal à Profª Ana Carolina Carius:** Embora a Seção 2 e a Seção 8 do Briefing prevejam a formação de grupos de 3 a 5 alunos (atribuindo 10% da nota ao critério *"Trabalho em equipe"* na Seção 12), este projeto será conduzido **integralmente de forma individual** pelo aluno **Marcio da Silva Eduardo (Matrícula: `2017101545`)**. Solicita-se respeitosamente a ciência e validação da professora orientadora quanto a essa configuração e à adaptação do critério equivalente de organização, autonomia e cumprimento integral das entregas individuais.
 
 Para garantir viabilidade realista dentro de um semestre letivo com apenas 1 integrante, o escopo foi dimensionado de forma enxuta e modular (regra *"Escopo realista"* da Seção 11 do Briefing), organizando todas as frentes em 5 pastas sequenciais dentro de `docs/CienciaDados/`:
 
 | Frente de Trabalho | Responsável Único | Diretório de Entrega |
 |---|---|---|
-| **1. Governança, Escopo & Documentação** | Marcio da Silva Eduardo (`2013101545`) | `docs/CienciaDados/01_escopo/` |
-| **2. Engenharia de Coleta (Scripts & Fontes)** | Marcio da Silva Eduardo (`2013101545`) | `docs/CienciaDados/02_dados_brutos/` |
-| **3. Pipeline de Limpeza, SQL & Dicionário** | Marcio da Silva Eduardo (`2013101545`) | `docs/CienciaDados/03_dados_tratados/` |
-| **4. Análise Exploratória (EDA) & Mapas** | Marcio da Silva Eduardo (`2013101545`) | `docs/CienciaDados/04_notebooks_eda/` |
-| **5. Produto Final, Dashboard & Apresentação** | Marcio da Silva Eduardo (`2013101545`) | `docs/CienciaDados/05_produto_relatorio/` |
+| **1. Governança, Escopo & Documentação** | Marcio da Silva Eduardo (`2017101545`) | `docs/CienciaDados/01_escopo/` |
+| **2. Engenharia de Coleta (Scripts & Fontes)** | Marcio da Silva Eduardo (`2017101545`) | `docs/CienciaDados/02_dados_brutos/` |
+| **3. Pipeline de Limpeza, SQL & Dicionário** | Marcio da Silva Eduardo (`2017101545`) | `docs/CienciaDados/03_dados_tratados/` |
+| **4. Análise Exploratória (EDA) & Mapas** | Marcio da Silva Eduardo (`2017101545`) | `docs/CienciaDados/04_notebooks_eda/` |
+| **5. Produto Final, Dashboard & Apresentação** | Marcio da Silva Eduardo (`2017101545`) | `docs/CienciaDados/05_produto_relatorio/` |
 
 ### Decisão 8 — Escopo do Produto Final (4 Entregas Obrigatórias da Seção 5)
 Ao final da Etapa 5, serão entregues em `docs/CienciaDados/05_produto_relatorio/` (com insumos das etapas anteriores):
@@ -151,14 +151,14 @@ Ao final da Etapa 5, serão entregues em `docs/CienciaDados/05_produto_relatorio
 - [x] **Fontes de dados reais e gratuitas identificadas** (PRF Dados Abertos, Data.Rio/CET-Rio, ANP, IBGE), sem dados inventados/simulados.
 - [x] **Restrições atendidas:** orçamento zero, ferramentas abertas gratuitas, volume gerenciável em notebook local/Colab e independência de parceria formal.
 - [x] **Privacidade e LGPD garantidas:** zero dados pessoais identificáveis; TCLE estruturado previsto para eventual coleta primária opcional.
-- [x] **Transparência sobre autoria:** registro explícito de execução individual por **Marcio da Silva Eduardo (`2013101545`)** submetido à aprovação da Profª **Ana Carolina Carius**.
+- [x] **Transparência sobre autoria:** registro explícito de execução individual por **Marcio da Silva Eduardo (`2017101545`)** submetido à aprovação da Profª **Ana Carolina Carius**.
 
 ---
 
 ## Anexo A — Modelo de TCLE Simplificado (Uso Apenas se Houver Formulário Opcional na Etapa 2)
 
 > **TERMO DE CONSENTIMENTO LIVRE E ESCLARECIDO (TCLE) — PESQUISA ACADÊMICA DE EXTENSÃO**  
-> Você está sendo convidado(a) a responder a um breve questionário acadêmico vinculado à disciplina **Projeto de Extensão em Ciência de Dados** do **Centro Universitário Unicarioca**, conduzido pelo estudante **Marcio da Silva Eduardo** (Matrícula `2013101545`), sob orientação da **Profª Ana Carolina Carius**.  
+> Você está sendo convidado(a) a responder a um breve questionário acadêmico vinculado à disciplina **Projeto de Extensão em Ciência de Dados** do **Centro Universitário Unicarioca**, conduzido pelo estudante **Marcio da Silva Eduardo** (Matrícula `2017101545`), sob orientação da **Profª Ana Carolina Carius**.  
 > 1. **Objetivo:** Compreender a percepção da comunidade do entorno do Rio Comprido e Zona Norte do RJ sobre pontos de risco viário, mobilidade e custos de deslocamento.  
 > 2. **Privacidade e Anonimato (LGPD — Lei nº 13.709/2018):** Não coletamos nome, e-mail, CPF, telefone ou placa de veículo. As respostas serão analisadas exclusivamente de forma estatística e agregada.  
 > 3. **Voluntariedade:** Sua participação é totalmente voluntária, gratuita e você pode interromper o preenchimento a qualquer momento sem qualquer prejuízo.  

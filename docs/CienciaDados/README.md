@@ -3,7 +3,7 @@
 > **Instituição:** Centro Universitário Unicarioca • **Curso:** Ciência da Computação  
 > **Disciplina:** Projeto de Extensão em Ciência de Dados (`2026.2`)  
 > **Professor(a) Orientador(a):** Ana Carolina Carius  
-> **Aluno Responsável (Execução Individual):** Marcio da Silva Eduardo (`2013101545` — `marcioeduardo.ti@gmail.com`)  
+> **Aluno Responsável (Execução Individual):** Marcio da Silva Eduardo (`2017101545` — `marcioeduardo.ti@gmail.com`)  
 
 ---
 

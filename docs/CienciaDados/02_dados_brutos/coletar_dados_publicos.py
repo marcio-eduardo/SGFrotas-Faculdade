@@ -1,7 +1,7 @@
 """
 Etapa 2 — Coleta Reprodutível de Dados Públicos Reais (Fase B)
 Projeto de Extensão em Ciência de Dados (Unicarioca 2026.2)
-Aluno Responsável: Marcio da Silva Eduardo (2013101545)
+Aluno Responsável: Marcio da Silva Eduardo (2017101545)
 
 Este script baixa exclusivamente dados públicos reais e gratuitos de:
 1. PRF (Polícia Rodoviária Federal) — Sinistros agrupados por ocorrência (2025 e 2026)
@@ -175,7 +175,7 @@ def write_catalog(records: list[dict[str, Any]], timestamp_iso: str) -> None:
         "",
         f"> **Data/Hora da Extração (UTC):** `{timestamp_iso}`  ",
         "> **Script Responsável:** `docs/CienciaDados/02_dados_brutos/coletar_dados_publicos.py`  ",
-        "> **Aluno Responsável:** Marcio da Silva Eduardo (`2013101545`)  ",
+        "> **Aluno Responsável:** Marcio da Silva Eduardo (`2017101545`)  ",
         "",
         "Todas as bases abaixo são **100% reais, públicas e oficiais**, coletadas diretamente das APIs e portais governamentais sem qualquer geração sintética.",
         "",

@@ -1,7 +1,7 @@
 # 🧪 Relatório de Auditoria e Qualidade dos Dados (Antes vs. Depois — Cláusula 25)
 
 > **Script Gerador:** `docs/CienciaDados/03_dados_tratados/limpar_e_estruturar.py` (`seed = 42`)  
-> **Aluno Responsável:** Marcio da Silva Eduardo (`2013101545`)  
+> **Aluno Responsável:** Marcio da Silva Eduardo (`2017101545`)  
 
 ## 1. Comparativo Quantitativo (Antes vs. Depois)
 

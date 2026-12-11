@@ -2,7 +2,7 @@
 
 > **Data/Hora da Extração (UTC):** `2026-12-08 18:13:09 UTC`  
 > **Script Responsável:** `docs/CienciaDados/02_dados_brutos/coletar_dados_publicos.py`  
-> **Aluno Responsável:** Marcio da Silva Eduardo (`2013101545`)  
+> **Aluno Responsável:** Marcio da Silva Eduardo (`2017101545`)  
 
 Todas as bases abaixo são **100% reais, públicas e oficiais**, coletadas diretamente das APIs e portais governamentais sem qualquer geração sintética.
 

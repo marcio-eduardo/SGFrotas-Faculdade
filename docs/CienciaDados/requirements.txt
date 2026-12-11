@@ -1,5 +1,5 @@
 # Dependências do Projeto de Extensão em Ciência de Dados (Unicarioca 2026.2)
-# Aluno: Marcio da Silva Eduardo (2013101545)
+# Aluno: Marcio da Silva Eduardo (2017101545)
 pandas>=2.2.0
 numpy>=1.26.0
 matplotlib>=3.8.0

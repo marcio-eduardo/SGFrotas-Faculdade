@@ -131,7 +131,7 @@ def main() -> None:
     <strong>Instituição:</strong> Centro Universitário Unicarioca • <strong>Curso:</strong> Ciência da Computação<br/>
     <strong>Disciplina:</strong> Projeto de Extensão em Ciência de Dados (<code>2026.2</code>) • <strong>Modalidade:</strong> Presencial / Híbrida<br/>
     <strong>Professor(a) Orientador(a):</strong> Ana Carolina Carius<br/>
-    <strong>Aluno Responsável (Execução Individual):</strong> <strong>Marcio da Silva Eduardo</strong> | Matrícula: <code>2013101545</code> | <code>marcioeduardo.ti@gmail.com</code>
+    <strong>Aluno Responsável (Execução Individual):</strong> <strong>Marcio da Silva Eduardo</strong> | Matrícula: <code>2017101545</code> | <code>marcioeduardo.ti@gmail.com</code>
   </div>
 
   <div class="intro">
@@ -161,7 +161,7 @@ def main() -> None:
     </div>
   </div>
 
-  <p style="text-align:center; font-size:12px; color:#475569; margin-top:20px;">Rio de Janeiro, 08 de dezembro de 2026 • Marcio da Silva Eduardo (2013101545) • Centro Universitário Unicarioca</p>
+  <p style="text-align:center; font-size:12px; color:#475569; margin-top:20px;">Rio de Janeiro, 08 de dezembro de 2026 • Marcio da Silva Eduardo (2017101545) • Centro Universitário Unicarioca</p>
 </body>
 </html>"""
 
