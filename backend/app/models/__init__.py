@@ -18,6 +18,7 @@ from backend.app.models.valecard import (
     ValeCardFaturamentoItem,
     ValeCardEstorno
 )
+from backend.app.models.iot import IotDispositivo, IotTelemetria, IotComandoAlerta
 
 __all__ = [
     "Tecnico",
@@ -40,7 +41,10 @@ __all__ = [
     "ValeCardResponsavel",
     "ValeCardFaturamento",
     "ValeCardFaturamentoItem",
-    "ValeCardEstorno"
+    "ValeCardEstorno",
+    "IotDispositivo",
+    "IotTelemetria",
+    "IotComandoAlerta"
 ]
 
 
