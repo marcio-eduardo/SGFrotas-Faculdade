@@ -325,4 +325,56 @@ export const api = {
   async getValeCardStatusConexao() {
     return fetchJson('/valecard/status-conexao');
   },
+
+  // =========================================================================
+  // TELEMETRIA IoT (ESP32 + MQTT + SSE REAL-TIME)
+  // =========================================================================
+
+  // 28. Status do Broker MQTT, Modo de Armazenamento e Resumo dos Dispositivos
+  async getIotStatus() {
+    return fetchJson('/iot/status');
+  },
+
+  // 29. Listagem de Dispositivos ESP32 Embarcados
+  async getIotDispositivos() {
+    return fetchJson('/iot/dispositivos');
+  },
+
+  // 30. Leituras Recentes de Telemetria (por Placa e Limite)
+  async getIotTelemetria(placa = '', limit = 40) {
+    const params = new URLSearchParams();
+    if (placa) params.append('placa', placa);
+    if (limit !== undefined && limit !== null) params.append('limit', limit);
+    const query = params.toString();
+    return fetchJson(`/iot/telemetria${query ? `?${query}` : ''}`);
+  },
+
+  // 31. Ingestão HTTP de Frame de Telemetria (Simulador / Teste End-to-End)
+  async postIotTelemetria(payload) {
+    return fetchJson('/iot/telemetria', {
+      method: 'POST',
+      body: JSON.stringify(payload),
+    });
+  },
+
+  // 32. Histórico de Alertas IoT e Comandos Remotos
+  async getIotAlertas(limit = 30) {
+    const params = new URLSearchParams();
+    if (limit !== undefined && limit !== null) params.append('limit', limit);
+    const query = params.toString();
+    return fetchJson(`/iot/alertas${query ? `?${query}` : ''}`);
+  },
+
+  // 33. Envio de Comando Bidirecional ao Dispositivo (Relé Ignição, Buzzer, Ping)
+  async sendIotCommand(placa, acao, origem = 'DASHBOARD_GESTOR') {
+    return fetchJson(`/iot/veiculos/${encodeURIComponent(placa)}/comandos`, {
+      method: 'POST',
+      body: JSON.stringify({ acao, origem }),
+    });
+  },
+
+  // 34. URL do Stream SSE em Tempo Real
+  getIotStreamUrl() {
+    return `${API_BASE_URL}/iot/stream`;
+  },
 };

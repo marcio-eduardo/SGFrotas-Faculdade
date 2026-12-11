@@ -11,6 +11,7 @@ import { ControleVeiculosPage } from './pages/ControleVeiculosPage';
 import { CombustivelPage } from './pages/CombustivelPage';
 import { MultasPage } from './pages/MultasPage';
 import { PainelTiPage } from './pages/PainelTiPage';
+import { TelemetriaIotPage } from './pages/TelemetriaIotPage';
 import { Smartphone, ClipboardCheck, Flame, ShieldAlert, CheckCircle2, ArrowRight } from 'lucide-react';
 
 function AppContent() {
@@ -146,6 +147,14 @@ function AppContent() {
         {/* 2. Painel Exclusivo de TI & Infraestrutura (TI_ADMIN) */}
         {activeTab === 'painel_ti' && <PainelTiPage />}
 
+        {/* 2.1 Central de Telemetria IoT (ESP32 + MQTT + SSE) */}
+        {activeTab === 'telemetria_iot' && (
+          <TelemetriaIotPage
+            refreshKey={refreshKey}
+            onBackToDashboard={() => handleSelectTab('dashboard')}
+          />
+        )}
+
         {/* 3. Dashboard Executivo & Indicadores de Frota (BI / Telemetria) */}
         {activeTab === 'dashboard' && (
           <DashboardPage
@@ -155,6 +164,7 @@ function AppContent() {
             onLoadingChange={setIsRefreshing}
             searchTerm={searchTerm}
             onNavigateVeiculos={handleNavigateVeiculos}
+            onNavigateIot={() => handleSelectTab('telemetria_iot')}
           />
         )}
 
@@ -258,6 +268,7 @@ function AppContent() {
 
         {/* 5. Outros módulos futuros mapeados */}
         {activeTab !== 'dashboard' &&
+          activeTab !== 'telemetria_iot' &&
           !isControleVeiculos &&
           activeTab !== 'combustivel' &&
           activeTab !== 'multas' &&
