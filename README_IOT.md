@@ -1,7 +1,8 @@
 # SGFrotas IoT — Telemetria Veicular, *Failsafe* Local e Atuação Remota (ESP32 + MQTT + FastAPI + React)
 
-> [!NOTE]
-> **Modalidade:** Projeto de Extensão em Internet das Coisas (Ciência da Computação) desenvolvido de forma **individual**.
+> **Instituição:** Centro Universitário Unicarioca • **Curso:** Engenharia da Computação  
+> **Disciplina:** Projeto de Extensão em Internet das Coisas (`2026.2`)  
+> **Aluno Responsável:** **Marcio da Silva Eduardo** | Matrícula: `2017101545`  
 
 Plataforma IoT integrada ao **SGFrotas** (cenário VeloceTech Serviços Técnicos & Conectividade S.A.) para monitoramento contínuo de veículos em campo via **ESP32 (Wokwi Web / PlatformIO)**, mensageria bidirecional **MQTT 3.1.1**, persistência **PostgreSQL (`Migration V6`)** com *fallback* resiliente em memória, streaming **SSE** em tempo real e painel de controle no **Dashboard React**.
 
@@ -133,7 +134,7 @@ npm run build
 ## Documentação da Entrega (`docs/iot/`) e Exportação Limpa
 
 - [`docs/iot/relatorio-tecnico-iot.md`](docs/iot/relatorio-tecnico-iot.md) — Base técnica estruturada do relatório (com diagrama Mermaid, pinagem completa, protocolos e espaços para evidências).
-- [`docs/iot/roteiro-video-individual.md`](docs/iot/roteiro-video-individual.md) — Roteiro de apresentação individual (9–11 min, sem leitura, checklist de demo ao vivo e link público).
+- [`docs/iot/roteiro-video-individual.md`](docs/iot/roteiro-video-individual.md) — Roteiro de apresentação em vídeo (9–11 min, sem leitura, checklist de demo ao vivo e link público).
 - [`docs/iot/guia-repositorio-git.md`](docs/iot/guia-repositorio-git.md) — Guia passo a passo para exportar e criar histórico Git incremental por marco técnico.
 - [`docs/iot/pdf-envio-template.md`](docs/iot/pdf-envio-template.md) — Folha de rosto / template para geração do PDF final no AVA (item 2.6).
 - [`scripts/exportar_repo_iot.ps1`](scripts/exportar_repo_iot.ps1) — Script PowerShell para gerar uma cópia limpa exclusiva para o GitHub da disciplina.

@@ -10,21 +10,20 @@
 
 ## Identificação do Projeto e Discente
 
-- **Disciplina:** Projeto de Extensão em Internet das Coisas
-- **Curso:** Ciência da Computação
+> **Instituição:** Centro Universitário Unicarioca • **Curso:** Engenharia da Computação  
+> **Disciplina:** Projeto de Extensão em Internet das Coisas (`2026.2`)  
+> **Aluno Responsável:** **Marcio da Silva Eduardo** | Matrícula: `2017101545` | `marcioeduardo.ti@gmail.com`  
+
 - **Título do Projeto:** SGFrotas IoT — Telemetria Veicular, *Failsafe* Local e Atuação Remota Bidirecional com ESP32, MQTT e FastAPI
 - **Cenário / Parceiro de Extensão (Simulado):** VeloceTech Serviços Técnicos & Conectividade S.A.
-- **Discente:** `[SEU NOME COMPLETO]`
-- **RA / Matrícula:** `[SEU RA]`
-- **Semestre / Turma:** `[2026.2 / SUA TURMA]`
 
 ---
 
 ## Links Oficiais da Entrega (Acesso Público Obrigatório)
 
 1. **Repositório GitHub (Código-fonte, Firmware Wokwi, Backend, Frontend e Documentação):**
-   - URL: `[https://github.com/SEU_USUARIO/sgfrotas-iot]`
-   - [ ] Testado em **janela anônima** (repositório público e acessível sem login).
+   - URL: `https://github.com/marcio-eduardo/SGFrotas-Faculdade/tree/entrega-iot`
+   - [x] Repositório público no GitHub com commits incrementais da entrega IoT.
 
 2. **Vídeo de Apresentação e Demonstração ao Vivo (Google Drive / OneDrive / YouTube Não Listado):**
    - URL: `[https://drive.google.com/file/d/... OU https://1drv.ms/...]`
