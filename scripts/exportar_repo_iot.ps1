@@ -215,6 +215,9 @@ if (Test-Path -LiteralPath $exportedGitIgnore -PathType Leaf) {
 $ForbiddenCheck = @(
     "docs\CienciaDados",
     "docs\Faculdade",
+    "docs\ComputacaoAvancada",
+    "docs\Computação Avançada",
+    "docs\SGFrotas_Sistema",
     "docs\Analise de requisitos",
     "Entrega",
     ".env",

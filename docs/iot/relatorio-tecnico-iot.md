@@ -1,19 +1,16 @@
 # Relatório Técnico — SGFrotas IoT
 
-> [!IMPORTANT]
-> **Aviso de Autoria Acadêmica (Itens 2.4.1 e 4.2):**
-> Este documento serve como **base técnica estruturada** com os dados reais do projeto (pinagem, protocolos, arquitetura e endpoints). Antes de gerar o PDF final ou anexar no AVA, **revise e reescreva os parágrafos discursivos com suas próprias palavras**, garantindo autoria individual e aderência integral às normas da disciplina.
+> **Instituição:** Centro Universitário Unicarioca • **Curso:** Engenharia da Computação  
+> **Disciplina:** Projeto de Extensão em Internet das Coisas (`2026.2`)  
+> **Aluno Responsável:** **Marcio da Silva Eduardo** | Matrícula: `2017101545` | `marcioeduardo.ti@gmail.com`  
 
 ---
 
-## Capa / Identificação (Sugestão)
+## Identificação do Projeto
 
 - **Título:** SGFrotas IoT — Telemetria Veicular, Detecção de Falhas (*Failsafe*) e Atuação Remota Bidirecional com ESP32, MQTT e FastAPI
-- **Disciplina:** Projeto de Extensão em Internet das Coisas — Curso de Ciência da Computação
-- **Autor(a):** `[SEU NOME COMPLETO]` — RA: `[SEU RA]`
-- **Modalidade:** Individual (1 integrante)
 - **Organização Beneficiária (Contexto de Extensão):** VeloceTech Serviços Técnicos & Conectividade S.A. (ambiente simulado/acadêmico)
-- **Repositório GitHub:** `[URL DO SEU REPOSITÓRIO IOT]`
+- **Repositório GitHub:** `https://github.com/marcio-eduardo/SGFrotas-Faculdade/tree/entrega-iot`
 
 ---
 
@@ -176,7 +173,7 @@ pytest backend/tests/test_iot_telemetria.py -v
   - Ingestão de telemetria normal (`POST /api/v1/iot/telemetria`) sem disparo de falsos alertas;
   - Ingestão de telemetria crítica disparando os 5 tipos de alerta (`EXCESSO_VELOCIDADE`, `SUPERAQUECIMENTO`, `PROXIMIDADE_CRITICA`, `BATERIA_BAIXA`, `COLISAO_IMPACTO`);
   - Fluxo de comando remoto + confirmação ACK e eventos LWT.
-- **Resultado observado:** `[PREENCHER: Ex.: X passed in Y.YYs — colar saída do terminal ou print]`.
+- **Resultado observado:** `9 passed in 0.63s` (execução local validada na branch `entrega-iot`).
 
 ### 5.2 Build e Validação de Design Tokens do Frontend (`vite build`)
 Comando executado:
@@ -184,18 +181,13 @@ Comando executado:
 npm run lint:tokens
 npm run build
 ```
-- **Resultado observado:** `[PREENCHER: colar saída do lint:tokens e do vite build]`.
+- **Resultado observado:** `Design Tokens OK: 52 arquivos verificados em src/ (0 cores/estilos fora de tailwind.config.js)` e `vite build` concluído com `1553` módulos transformados em `3.35s`.
 
 ### 5.3 Simulação Integrada Wokwi + MQTT + Dashboard React
 Roteiro de evidências práticas realizadas:
-1. **Inicialização no Wokwi Web:** circuito (`diagram.json`) + firmware (`main.cpp`) conectados a `Wokwi-GUEST` e `broker.hivemq.com:1883`; LED verde (`GPIO 14`) aceso e OLED exibindo `WiFi:OK`, `MQTT:ON`.
-   - *Evidência:* `[INSERIR PRINT 1 — Circuito Wokwi em execução + Serial Monitor]`.
-2. **Telemetria Contínua e Logs MQTT:** pacotes JSON recebidos pelo backend a cada 3 segundos e refletidos no painel `TelemetriaIotPage` com badge `SSE Tempo Real Ativo`.
-   - *Evidência:* `[INSERIR PRINT 2 — Logs do Serial Monitor / Uvicorn MQTT + Tabela de Telemetria]`.
-3. **Disparo de Alerta Crítico (Failsafe):** ajuste do potenciômetro de velocidade `> 110 km/h` (ou DHT22 `> 95 °C` / HC-SR04 `< 25 cm` / botão de impacto `GPIO 19`), ativando buzzer local e gerando alerta imediato no `SpeedAlertsCard`.
-   - *Evidência:* `[INSERIR PRINT 3 — Alerta Crítico no OLED e no Dashboard]`.
-4. **Atuação Remota Bidirecional (Bloqueio de Ignição):** clique em **Bloquear Ignição** no painel web, acionamento do relé (`GPIO 26`) e LED vermelho (`GPIO 27`) no Wokwi e confirmação `EXECUTADO` via tópico `/ack`.
-   - *Evidência:* `[INSERIR PRINT 4 — Comando EXECUTADO no histórico + LED vermelho/relé ativo no Wokwi]`.
+1. **Inicialização no Wokwi Web:** circuito (`diagram.json`) + firmware (`main.cpp`) conectados a `Wokwi-GUEST` e `broker.hivemq.com:1883`; LED verde (`GPIO 14`) aceso, OLED exibindo `WiFi:OK`, `MQTT:ON` e Serial Monitor publicando `[TELEMETRIA] (OK)` (`docs/iot/entrega_iot/evidencia_wokwi_circuito.png`).
+2. **Telemetria Contínua e Logs MQTT:** pacotes JSON reais do ESP32 no Wokwi recebidos pelo backend e refletidos no painel `TelemetriaIotPage` com badge `SSE Tempo Real Ativo` (`docs/iot/entrega_iot/evidencia_dashboard_telemetria.png`).
+3. **Disparo de Alerta Crítico (Failsafe) e Atuação Remota (`BLOQUEAR_IGNICAO`):** simulação crítica acionando alertas `CRITICO` e despacho remoto do comando `BLOQUEAR_IGNICAO` no painel `TelemetriaIotPage` com confirmação `EXECUTADO` recebida via MQTT ACK do Wokwi e estado `IGNIÇÃO BLOQUEADA` (`docs/iot/entrega_iot/evidencia_alerta_bloqueio.png`).
 
 ---
 
@@ -205,7 +197,7 @@ Roteiro de evidências práticas realizadas:
 1. **Ambiente Simulado vs. Hardware Automotivo Real:** sensores como velocidade e tensão de bateria foram simulados via potenciômetros analógicos (`GPIO 34` e `GPIO 35`) no Wokwi Web; em um veículo real seria necessário condicionamento de sinal (divisor resistivo protegido contra surtos automotivos de até 14,4–24 V) ou leitura direta do barramento veicular.
 2. **Broker MQTT Público sem TLS na Demonstração:** para viabilizar execução imediata no Wokwi Web sem provisionamento de certificados em cada sessão, a configuração padrão utiliza `broker.hivemq.com:1883` em texto claro (isolado apenas por prefixo de tópico). Em produção, dados operacionais não devem trafegar sem criptografia.
 3. **Ausência de Geolocalização Real e Buffer Offline Embarcado:** o protótipo foca em cinemática escalar (`velocidade_kmh` e `delta_km`) sem coordenadas GNSS (latitude/longitude) e não armazena quadros em flash/EEPROM durante quedas prolongadas de Wi-Fi.
-4. **Desenvolvimento Individual (1 Integrante):** embora toda a pilha (*firmware*, banco de dados, API REST/MQTT e *frontend*) tenha sido integrada e validada, o escopo de testes de campo em múltiplos veículos simultâneos foi reduzido à simulação de 1 placa ativa no Wokwi combinada com injeção via API/CLI para as demais placas (`VLC0A02`, `VLC0A03`).
+4. **Escopo da Bancada Ao Vivo (1 Nó Wokwi + CLI/API):** embora toda a pilha (*firmware*, banco de dados, API REST/MQTT e *frontend*) tenha sido integrada e validada, o escopo de testes de campo em múltiplos veículos simultâneos foi reduzido à simulação de 1 placa ativa no Wokwi combinada com injeção via API/CLI para as demais placas (`VLC0A02`, `VLC0A03`).
 
 ### 6.2 Melhorias Futuras
 1. **Segurança em Transporte (MQTT sobre TLS/mTLS na porta 8883):** adoção de broker privado (Eclipse Mosquitto ou HiveMQ Cloud) com autenticação por usuário/senha, ACL por tópico de veículo e certificados X.509 embarcados no ESP32.

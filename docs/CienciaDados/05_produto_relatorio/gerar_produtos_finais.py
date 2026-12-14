@@ -339,7 +339,7 @@ def build_final_report() -> None:
 
     md = f"""# 📑 Relatório Final Diagnóstico — Projeto de Extensão em Ciência de Dados (2026.2)
 
-> **Instituição:** Centro Universitário Unicarioca • **Curso:** Ciência da Computação  
+> **Instituição:** Centro Universitário Unicarioca • **Curso:** Engenharia da Computação  
 > **Disciplina:** Projeto de Extensão em Ciência de Dados (`2026.2`)  
 > **Professor(a) Orientador(a):** Ana Carolina Carius  
 > **Aluno Responsável (Execução Individual):** Marcio da Silva Eduardo (`2017101545` — `marcioeduardo.ti@gmail.com`)  
@@ -429,7 +429,7 @@ Do ponto de vista socioemocional e extensionista, o contato analítico com o ter
 <body>
   <h1>Relatório Final Diagnóstico — Segurança Viária, Mobilidade e Combustíveis (Entorno Unicarioca / RJ)</h1>
   <div class="meta">
-    <strong>Instituição:</strong> Centro Universitário Unicarioca • <strong>Curso:</strong> Ciência da Computação<br/>
+    <strong>Instituição:</strong> Centro Universitário Unicarioca • <strong>Curso:</strong> Engenharia da Computação<br/>
     <strong>Disciplina:</strong> Projeto de Extensão em Ciência de Dados (<code>2026.2</code>)<br/>
     <strong>Professor(a) Orientador(a):</strong> Ana Carolina Carius<br/>
     <strong>Aluno Responsável (Execução Individual):</strong> <strong>Marcio da Silva Eduardo</strong> | Matrícula: <code>2017101545</code> | <code>marcioeduardo.ti@gmail.com</code>

@@ -16,7 +16,7 @@ Cria o quadro de tarefas do SGFrotas a partir do backlog da Tarefa 3: 17 histór
 ## Rodar
 
 ```powershell
-cd docs\Faculdade\quadro_github
+cd docs\ComputacaoAvancada\03_planejamento_e_github\quadro_github
 
 # 1) Simulação: lista o que seria criado, sem acessar o GitHub
 .\criar_quadro_github.ps1 -Repo SEU-USUARIO/sgfrotas-backlog -DryRun

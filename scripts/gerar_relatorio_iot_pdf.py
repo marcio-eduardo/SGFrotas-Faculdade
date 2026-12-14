@@ -1,6 +1,6 @@
 """
 Gerador do Relatório Técnico em HTML e PDF — SGFrotas IoT
-Projeto de Extensão em Internet das Coisas (Ciência da Computação)
+Projeto de Extensão em Internet das Coisas (Engenharia da Computação)
 
 Gera em entrega_iot/:
   - Relatorio_Tecnico_SGFrotas_IoT.html (auto-contido, diagramas SVG vetoriais e @media print)
@@ -9,20 +9,33 @@ Gera em entrega_iot/:
 
 from __future__ import annotations
 
+import base64
 import shutil
 import subprocess
 import tempfile
 from pathlib import Path
 
 ROOT_DIR = Path(__file__).resolve().parent.parent
-OUT_DIR = ROOT_DIR / "entrega_iot"
+OUT_DIR = ROOT_DIR / "docs" / "iot" / "entrega_iot"
 HTML_PATH = OUT_DIR / "Relatorio_Tecnico_SGFrotas_IoT.html"
 PDF_PATH = OUT_DIR / "Relatorio_Tecnico_SGFrotas_IoT.pdf"
 
-# Edite os campos abaixo antes de gerar a versão final de entrega no AVA:
-AUTOR_NOME = "[PREENCHER SEU NOME COMPLETO]"
-AUTOR_RA = "[PREENCHER SEU RA]"
-GITHUB_URL = "[PREENCHER URL DO REPOSITÓRIO GITHUB IOT]"
+AUTOR_NOME = "Marcio da Silva Eduardo"
+AUTOR_RA = "2017101545"
+GITHUB_URL = "https://github.com/marcio-eduardo/SGFrotas-Faculdade/tree/entrega-iot"
+
+
+def _embed_evidence_html(filename: str, caption: str, fallback_text: str) -> str:
+    img_path = OUT_DIR / filename
+    if img_path.exists():
+        b64 = base64.b64encode(img_path.read_bytes()).decode("ascii")
+        return (
+            '<figure class="evidence-figure">'
+            f'<img src="data:image/png;base64,{b64}" alt="{caption}" />'
+            f"<figcaption>{caption}</figcaption>"
+            "</figure>"
+        )
+    return f'<div class="evidence-slot">{fallback_text}</div>'
 
 
 def find_browser() -> str | None:
@@ -99,10 +112,10 @@ def build_html() -> str:
     }}
     .meta-grid {{
       display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 8px 18px;
+      grid-template-columns: 1fr;
+      gap: 6px;
       background: #f8fafc;
-      border: 1px solid #e2e8f0;
+      border: 1px solid #cbd5e1;
       border-radius: 8px;
       padding: 12px 16px;
       font-size: 12.5px;
@@ -193,6 +206,30 @@ def build_html() -> str:
       color: #334155;
       page-break-inside: avoid;
     }}
+    .evidence-figure {{
+      margin: 12px 0;
+      padding: 10px;
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      background: #f8fafc;
+      text-align: center;
+      page-break-inside: avoid;
+    }}
+    .evidence-figure img {{
+      width: 100%;
+      max-height: 440px;
+      object-fit: contain;
+      border-radius: 6px;
+      border: 1px solid #e2e8f0;
+      display: block;
+      margin: 0 auto;
+    }}
+    .evidence-figure figcaption {{
+      margin-top: 8px;
+      font-size: 11.5px;
+      color: #475569;
+      font-weight: 600;
+    }}
     .ok-pill {{
       display: inline-block;
       background: #dcfce7;
@@ -227,18 +264,15 @@ def build_html() -> str:
 <body>
   <div class="page">
     <header class="cover">
-      <div class="badge">Projeto de Extensão em Internet das Coisas • Ciência da Computação</div>
+      <div class="badge">Projeto de Extensão em Internet das Coisas • Engenharia da Computação</div>
       <h1>SGFrotas IoT — Telemetria Veicular, Failsafe Local e Atuação Remota Bidirecional</h1>
       <p class="subtitle">Integração de nó embarcado ESP32 (Wokwi), mensageria MQTT 3.1.1, API FastAPI, PostgreSQL e Torre de Controle React em tempo real.</p>
       <div class="meta-grid">
-        <div><strong>Autor(a):</strong> {AUTOR_NOME}</div>
-        <div><strong>Matrícula / RA:</strong> {AUTOR_RA}</div>
-        <div><strong>Modalidade:</strong> Individual (1 integrante)</div>
+        <div><strong>Instituição:</strong> Centro Universitário Unicarioca • <strong>Curso:</strong> Engenharia da Computação</div>
+        <div><strong>Disciplina:</strong> Projeto de Extensão em Internet das Coisas (<code>2026.2</code>)</div>
+        <div><strong>Aluno Responsável:</strong> <strong>{AUTOR_NOME}</strong> | Matrícula: <code>{AUTOR_RA}</code> | <code>marcioeduardo.ti@gmail.com</code></div>
         <div><strong>Cenário de Extensão:</strong> VeloceTech Serviços Técnicos &amp; Conectividade S.A.</div>
-        <div style="grid-column: 1 / -1;"><strong>Repositório GitHub:</strong> {GITHUB_URL}</div>
-      </div>
-      <div class="notice">
-        <strong>Nota de Revisão Acadêmica (Itens 2.4.1 e 4.2):</strong> Antes do envio definitivo no AVA, preencha os campos de identificação acima, revise os textos com suas próprias palavras e adicione os prints da sua execução ao vivo no Wokwi Web na Seção 5.
+        <div><strong>Repositório GitHub:</strong> {GITHUB_URL}</div>
       </div>
     </header>
 
@@ -507,7 +541,7 @@ def build_html() -> str:
           <tr>
             <td>Suíte IoT Backend (API + LWT + ACK + Regras)</td>
             <td><code>python -m pytest backend/tests/test_iot_telemetria.py -v</code></td>
-            <td><strong>9 passed in 1.56s</strong> (validado em modo <code>memory_fallback</code> com <code>MQTT_ENABLED=false</code>).</td>
+            <td><strong>9 passed in 0.63s</strong> (validado em modo <code>memory_fallback</code> com <code>MQTT_ENABLED=false</code>).</td>
             <td><span class="ok-pill">PASSOU</span></td>
           </tr>
           <tr>
@@ -519,7 +553,7 @@ def build_html() -> str:
           <tr>
             <td>Build de Produção Frontend</td>
             <td><code>npm run build</code></td>
-            <td><strong>1553 módulos transformados</strong>, bundle gerado em <strong>3.63s</strong> sem erros.</td>
+            <td><strong>1553 módulos transformados</strong>, bundle gerado em <strong>3.35s</strong> sem erros.</td>
             <td><span class="ok-pill">PASSOU</span></td>
           </tr>
           <tr>
@@ -537,13 +571,22 @@ def build_html() -> str:
         </tbody>
       </table>
 
-      <h3>5.2 Evidências da Execução Simulada (Wokwi Web + Dashboard)</h3>
-      <div class="evidence-slot">
-        <strong>[Espaço para Print 1 — Simulação Wokwi em Execução]:</strong> Capturar circuito com LED verde (<code>GPIO 14</code>) aceso, OLED mostrando <code>VLC0A01 / WiFi:OK / MQTT:ON</code> e Serial Monitor publicando telemetria JSON.
-      </div>
-      <div class="evidence-slot">
-        <strong>[Espaço para Print 2 — Alerta Crítico &amp; Bloqueio Remoto]:</strong> Capturar Dashboard (<code>TelemetriaIotPage</code>) exibindo alerta <code>CRITICO</code> e comando <code>BLOQUEAR_IGNICAO</code> com status <code>EXECUTADO</code> ao mesmo tempo em que o LED vermelho (<code>GPIO 27</code>) e Relé (<code>GPIO 26</code>) acendem no Wokwi.
-      </div>
+      <h3>5.2 Evidências da Execução Simulada (Wokwi Web + MQTT + Dashboard React)</h3>
+      {_embed_evidence_html(
+          "evidencia_wokwi_circuito.png",
+          "Figura 1 — Circuito ESP32 no Wokwi Web conectado a Wokwi-GUEST e broker.hivemq.com:1883, com LED verde (GPIO 14) aceso, OLED SSD1306 (WiFi:OK, MQTT:ON, IGN:LIB) e Serial Monitor publicando telemetria JSON.",
+          "<strong>[Espaço para Print 1 — Circuito Wokwi Web]:</strong> Salve em <code>docs/iot/entrega_iot/evidencia_wokwi_circuito.png</code>."
+      )}
+      {_embed_evidence_html(
+          "evidencia_dashboard_telemetria.png",
+          "Figura 2 — Painel TelemetriaIotPage recebendo pacotes reais do ESP32 no Wokwi Web via broker.hivemq.com:1883 e streaming SSE em tempo real (VLC0A01).",
+          "<strong>[Espaço para Print 2 — Dashboard TelemetriaIotPage]:</strong> Capture o painel com SSE ativo e telemetria contínua."
+      )}
+      {_embed_evidence_html(
+          "evidencia_alerta_bloqueio.png",
+          "Figura 3 — Disparo de alerta crítico (COLISÃO/IMPACTO) e execução do comando remoto BLOQUEAR_IGNICAO confirmado pelo Wokwi via MQTT ACK (status EXECUTADO e IGNIÇÃO BLOQUEADA).",
+          "<strong>[Espaço para Print 3 — Alerta Crítico &amp; Bloqueio Remoto]:</strong> Capture o Dashboard com alerta CRITICO e comando BLOQUEAR_IGNICAO EXECUTADO."
+      )}
     </section>
 
     <section>
@@ -553,7 +596,7 @@ def build_html() -> str:
         <li><strong>Sensores simulados em bancada virtual:</strong> velocidade e bateria são simuladas via potenciômetros no Wokwi; em veículos reais é necessário condicionamento de tensão automotiva (12–24 V) ou interface CAN/OBD-II.</li>
         <li><strong>Broker MQTT público sem TLS na demonstração:</strong> utilizado <code>broker.hivemq.com:1883</code> com isolamento por prefixo de tópico para viabilizar execução direta no Wokwi Web sem gestão de certificados.</li>
         <li><strong>Ausência de GNSS real e buffer em flash:</strong> o protótipo calcula deslocamento escalar (<code>delta_km</code>) sem coordenadas GPS reais e sem fila offline persistida em memória flash no ESP32.</li>
-        <li><strong>Escopo individual:</strong> a simulação ao vivo no Wokwi opera sobre 1 nó ativo (<code>VLC0A01</code>), sendo as demais placas (<code>VLC0A02</code>, <code>VLC0A03</code>) exercitadas via simulador CLI/API.</li>
+        <li><strong>Escopo da bancada ao vivo:</strong> a simulação ao vivo no Wokwi opera sobre 1 nó ativo (<code>VLC0A01</code>), sendo as demais placas (<code>VLC0A02</code>, <code>VLC0A03</code>) exercitadas via simulador CLI/API.</li>
       </ul>
 
       <h3>6.2 Melhorias Futuras</h3>
@@ -566,7 +609,7 @@ def build_html() -> str:
     </section>
 
     <footer class="footer">
-      SGFrotas IoT • Relatório Técnico — Projeto de Extensão em Internet das Coisas (Ciência da Computação)
+      SGFrotas IoT • Relatório Técnico — Projeto de Extensão em Internet das Coisas (Engenharia da Computação)
     </footer>
   </div>
 </body>

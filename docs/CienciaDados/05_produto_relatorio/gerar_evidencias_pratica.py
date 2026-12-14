@@ -128,7 +128,7 @@ def main() -> None:
   <h1>Evidências da Prática — Projeto de Extensão em Ciência de Dados</h1>
 
   <div class="meta">
-    <strong>Instituição:</strong> Centro Universitário Unicarioca • <strong>Curso:</strong> Ciência da Computação<br/>
+    <strong>Instituição:</strong> Centro Universitário Unicarioca • <strong>Curso:</strong> Engenharia da Computação<br/>
     <strong>Disciplina:</strong> Projeto de Extensão em Ciência de Dados (<code>2026.2</code>) • <strong>Modalidade:</strong> Presencial / Híbrida<br/>
     <strong>Professor(a) Orientador(a):</strong> Ana Carolina Carius<br/>
     <strong>Aluno Responsável (Execução Individual):</strong> <strong>Marcio da Silva Eduardo</strong> | Matrícula: <code>2017101545</code> | <code>marcioeduardo.ti@gmail.com</code>

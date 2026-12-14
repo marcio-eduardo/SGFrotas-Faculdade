@@ -1,4 +1,8 @@
-# Roteiro de Apresentação em Vídeo — SGFrotas IoT (Individual)
+# Roteiro de Apresentação em Vídeo — SGFrotas IoT
+
+> **Instituição:** Centro Universitário Unicarioca • **Curso:** Engenharia da Computação  
+> **Disciplina:** Projeto de Extensão em Internet das Coisas (`2026.2`)  
+> **Aluno Responsável:** **Marcio da Silva Eduardo** | Matrícula: `2017101545`  
 
 > [!IMPORTANT]
 > **Regras Críticas do Vídeo (Item 2.5):**
@@ -42,7 +46,7 @@ Antes de apertar **Gravar** (OBS Studio, Loom, Teams ou Meet), deixe tudo aberto
 ## 3. Tópicos-Guia de Fala (NÃO ler texto corrido)
 
 ### Bloco 1 — Abertura e Problema (`00:00 – 01:30`)
-- Apresentar seu nome, curso (Ciência da Computação) e disciplina (Projeto de Extensão em IoT).
+- Apresentar seu nome, curso (Engenharia da Computação) e disciplina (Projeto de Extensão em IoT).
 - Contextualizar o problema fora do ambiente acadêmico:
   - Cenário da frota **VeloceTech** (veículos técnicos em campo).
   - Dores reais: falta de visibilidade entre retirada e devolução, atraso em manutenção preventiva, demora para detectar colisão/superaquecimento e ausência de bloqueio remoto em emergência.

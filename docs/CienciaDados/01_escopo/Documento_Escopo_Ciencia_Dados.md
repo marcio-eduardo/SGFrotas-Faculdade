@@ -1,6 +1,6 @@
 # 📋 Etapa 1 — Documento de Escopo e Plano de Trabalho
 
-> **Instituição:** Centro Universitário Unicarioca • **Curso:** Ciência da Computação  
+> **Instituição:** Centro Universitário Unicarioca • **Curso:** Engenharia da Computação  
 > **Disciplina:** Projeto de Extensão em Ciência de Dados (`2026.2`) • **Modalidade:** Presencial / Híbrida  
 > **Professor(a) Orientador(a):** Ana Carolina Carius  
 > **Aluno Responsável (Execução Individual):** **Marcio da Silva Eduardo** | Matrícula: `2017101545`  

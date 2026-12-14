@@ -1,6 +1,6 @@
 # 📋 Plano de Ação do Projeto — Projeto de Extensão em Ciência de Dados
 
-> **Instituição:** Centro Universitário Unicarioca • **Curso:** Ciência da Computação  
+> **Instituição:** Centro Universitário Unicarioca • **Curso:** Engenharia da Computação  
 > **Disciplina:** Projeto de Extensão em Ciência de Dados (`2026.2`) • **Modalidade:** Presencial / Híbrida  
 > **Professor(a) Orientador(a):** Ana Carolina Carius  
 > **Aluno Responsável (Execução Individual):** **Marcio da Silva Eduardo** | Matrícula: `2017101545` | `marcioeduardo.ti@gmail.com`  
@@ -41,7 +41,7 @@ Embora órgãos públicos como a Polícia Rodoviária Federal (PRF), a Agência 
 A Ciência de Dados permite integrar, limpar, georreferenciar e cruzar essas fontes públicas reais para revelar padrões ocultos — como horários e dias da semana de maior gravidade viária, causas mais frequentes em corredores de acesso ao Rio Comprido/Zona Norte, e janelas econômicas de paridade energética entre Etanol e Gasolina — transformando dados brutos em utilidade pública verificável.
 
 ### 3.2 Justificativa da escolha
-A escolha deste Tema Próprio une a relevância social direta para quem circula pelo entorno da Unicarioca com a aplicação madura de competências adquiridas em Ciência da Computação, aproveitando conceitos de domínio estruturados previamente no projeto acadêmico **SGFrotas** (gestão preventiva de segurança viária e eficiência de combustível), porém construindo um **pipeline analítico 100% novo, real e auditável** — sem dados fictícios ou sintéticos.
+A escolha deste Tema Próprio une a relevância social direta para quem circula pelo entorno da Unicarioca com a aplicação madura de competências adquiridas em Engenharia da Computação, aproveitando conceitos de domínio estruturados previamente no projeto acadêmico **SGFrotas** (gestão preventiva de segurança viária e eficiência de combustível), porém construindo um **pipeline analítico 100% novo, real e auditável** — sem dados fictícios ou sintéticos.
 
 Do ponto de vista de viabilidade em um semestre letivo sob execução individual, o tema apoia-se em bases governamentais abertas, gratuitas e consolidadas (PRF, ANP, IBGE e Data.Rio), eliminando riscos de inviabilização por ausência de parcerias privadas formais (Seção 8 do Briefing) e permitindo entregas quantitativas verificáveis para a comunidade e para a avaliação docente.
 

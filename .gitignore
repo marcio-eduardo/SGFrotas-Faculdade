@@ -70,6 +70,8 @@ novo/
 *.md
 !docs/CienciaDados/**/*.md
 !docs/CienciaDados/*.md
+!docs/ComputacaoAvancada/**/*.md
+!docs/ComputacaoAvancada/*.md
 *.dump
 *.backup
 *.sqlite3
@@ -91,6 +93,10 @@ mcp_config.json
 walkthrough/
 
 # --- Proteção LGPD: Documentos/Planilhas/Tokens Corporativos Reais ---
+docs/SGFrotas_Sistema/dados_corporativos_lgpd/
+docs/SGFrotas_Sistema/analise_requisitos/
+docs/SGFrotas_Sistema/planejamento_scrum/Sketch/
+docs/SGFrotas_Sistema/planejamento_scrum/cronograma_V2.json
 docs/Planilhas/
 docs/ValeCard/
 docs/Positivo/

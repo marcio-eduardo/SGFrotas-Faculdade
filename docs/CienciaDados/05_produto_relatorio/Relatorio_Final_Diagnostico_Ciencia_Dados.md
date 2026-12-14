@@ -1,6 +1,6 @@
 # 📑 Relatório Final Diagnóstico — Projeto de Extensão em Ciência de Dados (2026.2)
 
-> **Instituição:** Centro Universitário Unicarioca • **Curso:** Ciência da Computação  
+> **Instituição:** Centro Universitário Unicarioca • **Curso:** Engenharia da Computação  
 > **Disciplina:** Projeto de Extensão em Ciência de Dados (`2026.2`)  
 > **Professor(a) Orientador(a):** Ana Carolina Carius  
 > **Aluno Responsável (Execução Individual):** Marcio da Silva Eduardo (`2017101545` — `marcioeduardo.ti@gmail.com`)  
