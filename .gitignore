@@ -106,6 +106,15 @@ docs/HTML Legado/
 docs/Scrum/
 docs/Scketch/
 
+# --- Vídeos & PDFs das pastas de entregas (manter local, não versionar binários grandes no GitHub) ---
+*.mp4
+*.mkv
+*.mov
+*.avi
+docs/ComputacaoAvancada/**/*.pdf
+docs/CienciaDados/**/*.pdf
+docs/iot/**/*.pdf
+
 # --- Ciência de Dados (2026.2): Ignorar brutos pesados (>50 MB) e pastas locais de upload ---
 docs/CienciaDados/02_dados_brutos/arquivos/
 docs/CienciaDados/06_pacote_envio_ava/

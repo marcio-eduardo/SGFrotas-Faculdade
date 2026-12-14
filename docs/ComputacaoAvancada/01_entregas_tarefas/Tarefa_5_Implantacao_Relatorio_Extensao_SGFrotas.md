@@ -8,6 +8,7 @@
 > - Antônio Costa Gomes da Silva | Matrícula: `2024201078`  
 > **Data de Entrega:** Dezembro de 2026  
 > **Repositório:** `https://github.com/marcio-eduardo/SGFrotas-Faculdade`  
+> **Vídeo / Pasta de Entregas (Google Drive):** `https://drive.google.com/drive/folders/1hStrTn7nmkwmBawV96XfN_2gHn7N5Uog?usp=sharing`  
 > **Status:** ✅ Implantação Local Documentada em Produção Docker + Nginx (`http://localhost:8082`), Material de Apoio Concluído e Relatório Consolidado
 
 ---
@@ -26,7 +27,7 @@ Na **Tarefa 5**, a solução foi preparada para uso e demonstração em ambiente
 | :--- | :--- | :---: |
 | **Sistema em Produção (Instalação Local Documentada)** | URL de Acesso Unificado: `http://localhost:8082` (Swagger: `http://localhost:8082/docs`) • Orquestração em `docker-compose.prod.yml` (`Dockerfile.prod` + `nginx.prod.conf`) • Guia em [Guia_Implantacao_Producao_SGFrotas.html](Guia_Implantacao_Producao_SGFrotas.html) | ✅ Construído e verificado (`healthy`) |
 | **Material de Apoio (Manual do Usuário)** | [Manual_Usuario_SGFrotas.md](Manual_Usuario_SGFrotas.md) e versão web/PDF [Manual_Usuario_SGFrotas.html](Manual_Usuario_SGFrotas.html) | ✅ Concluído |
-| **Material de Apoio (Roteiro de Vídeo Screen-Share 4 min)** | [Roteiro_Video_SGFrotas.md](Roteiro_Video_SGFrotas.md) e versão web/PDF [Roteiro_Video_SGFrotas.html](Roteiro_Video_SGFrotas.html) | ✅ Concluído |
+| **Material de Apoio (Roteiro e Vídeo Demonstrativo)** | [Roteiro_Video_SGFrotas.md](Roteiro_Video_SGFrotas.md) • [Roteiro_Video_SGFrotas.html](Roteiro_Video_SGFrotas.html) • Gravação publicada no Google Drive: [Pasta de Entrega (Vídeo)](https://drive.google.com/drive/folders/1hStrTn7nmkwmBawV96XfN_2gHn7N5Uog?usp=sharing) | ✅ Concluído e Publicado |
 | **Código-Fonte & Infraestrutura Publicados** | `https://github.com/marcio-eduardo/SGFrotas-Faculdade` (branches `main`, `develop`, `feature/*`, `test/qa-suite`, `docs/tarefa-4`) | ✅ Publicado (LGPD compliant) |
 | **Relatório Final de Extensão** | [Tarefa_5_Implantacao_Relatorio_Extensao_SGFrotas.md](Tarefa_5_Implantacao_Relatorio_Extensao_SGFrotas.md) / [Tarefa_5_Implantacao_Relatorio_Extensao_SGFrotas.html](Tarefa_5_Implantacao_Relatorio_Extensao_SGFrotas.html) | ✅ Concluído |
 

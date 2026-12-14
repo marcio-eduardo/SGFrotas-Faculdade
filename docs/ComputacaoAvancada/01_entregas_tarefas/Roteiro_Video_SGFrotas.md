@@ -3,6 +3,7 @@
 > **Disciplina:** SM262208 - 134498 - Projeto de Extensão de Computação Avançada  
 > **Projeto:** SGFrotas — Sistema Integrado de Gestão de Frotas e Operações de Campo  
 > **Alunos:** Marcio da Silva Eduardo (`2017101545`) • Antônio Costa Gomes da Silva (`2024201078`)  
+> **Link do Vídeo Publicado (Google Drive):** `https://drive.google.com/drive/folders/1hStrTn7nmkwmBawV96XfN_2gHn7N5Uog?usp=sharing`  
 > **Duração Alvo:** ~4 minutos (resolução recomendada: 1080p, navegador em `http://localhost:8082`)
 
 ---
